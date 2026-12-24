@@ -1,0 +1,1164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Staffing Solutions | BC Tech Staffing</title>
+
+<meta name="description" content="BC Tech Staffing offers nationwide temporary staffing, temp-to-hire, direct hire and customized workforce solutions for businesses across multiple industries.">
+
+<style>
+
+:root {
+    --navy: #123653;
+    --dark: #0c263c;
+    --blue: #176c9c;
+    --light: #f2f5f7;
+    --text: #344454;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1320px;
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--dark);
+    color: white;
+    font-size: 13px;
+    padding: 8px 0;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.top-bar a {
+    color: white;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e3e8ec;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 95px;
+    gap: 25px;
+}
+
+.logo img {
+    width: 210px;
+    max-height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.current {
+    color: var(--blue);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: var(--navy);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8,31,49,0.94),
+            rgba(8,31,49,0.45)
+        ),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2000&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.page-banner h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 0 0 14px;
+}
+
+.page-banner p {
+    font-size: 19px;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+/* BREADCRUMBS */
+
+.breadcrumb {
+    padding: 14px 0;
+    background: var(--light);
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--blue);
+}
+
+/* GENERAL CONTENT */
+
+section {
+    padding: 40px 0;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.content-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.light-section {
+    background: var(--light);
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 4px 8px 4px 0;
+}
+
+.button:hover {
+    background: #10547c;
+}
+
+.button-white {
+    background: white;
+    color: var(--navy);
+}
+
+.button-white:hover {
+    background: #e5edf3;
+}
+
+/* SERVICE NAVIGATION */
+
+.service-navigation {
+    background: var(--navy);
+    padding: 18px 0;
+}
+
+.service-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 35px;
+}
+
+.service-links a {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.service-links a:hover {
+    text-decoration: underline;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+/* SERVICE BENEFITS */
+
+.benefits {
+    padding-left: 20px;
+    margin: 15px 0 22px;
+}
+
+.benefits li {
+    padding: 4px 0;
+}
+
+/* RECRUITMENT AND SUPPORT */
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.support-item {
+    border-top: 3px solid var(--blue);
+    padding-top: 18px;
+}
+
+.support-item p {
+    font-size: 15px;
+}
+
+/* INDUSTRY EXPERIENCE */
+
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.industry-link {
+    background: white;
+    border-left: 3px solid var(--blue);
+    padding: 16px;
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.industry-link:hover {
+    background: #e4edf3;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: #d6e1ea;
+    padding: 38px 0 18px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-logo {
+    width: 190px;
+    max-height: 90px;
+    object-fit: contain;
+    background: white;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: block;
+    color: #d6e1ea;
+    margin-bottom: 8px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #3c5265;
+    padding-top: 18px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* MOBILE AND TABLET */
+
+@media (max-width: 1050px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        min-height: 80px;
+        padding: 10px 0;
+        gap: 0;
+    }
+
+    .logo img {
+        width: 175px;
+        max-height: 70px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 13px 0;
+        border-top: 1px solid #e3e8ec;
+    }
+
+    .industry-grid,
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        font-size: 11px;
+    }
+
+    .page-banner {
+        min-height: 300px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 28px 0;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .split,
+    .support-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .content-image {
+        height: 230px;
+    }
+
+    .service-links {
+        gap: 12px 20px;
+    }
+
+    .service-links a {
+        font-size: 13px;
+    }
+
+    .industry-grid {
+        gap: 10px;
+    }
+
+    .industry-link {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .footer-company {
+        grid-column: 1 / -1;
+    }
+
+    .button {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container">
+        <span>Nationwide Workforce Solutions</span>
+        <a href="tel:9565909085">956-590-9085</a>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navigation">
+
+        <a href="index.html" class="logo">
+            <img src="logo.jpg" alt="BC Tech Staffing">
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-controls="mainNav"
+            aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="mainNav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html" class="current" aria-current="page">Employers</a>
+            <a href="industries.html">Industries</a>
+            <a href="careers.html">Job Seekers</a>
+            <a href="locations.html">Locations</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- PAGE BANNER -->
+
+<div class="page-banner">
+    <div class="container">
+
+        <h1>Workforce Solutions Built Around Your Business</h1>
+
+        <p>
+            The right people. The right solutions.
+            A staffing partner committed to your success.
+        </p>
+
+        <a href="request.html" class="button">
+            Request Talent
+        </a>
+
+        <a href="contact.html" class="button button-white">
+            Speak With Our Team
+        </a>
+
+    </div>
+</div>
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+    <div class="container">
+        <a href="index.html">Home</a> / Staffing Solutions
+    </div>
+</div>
+
+<!-- INTRODUCTION -->
+
+<section>
+    <div class="container">
+
+        <div class="introduction">
+
+            <h2>Your Workforce. Our Commitment.</h2>
+
+            <p>
+                Finding qualified, dependable employees
+                should not prevent your business from
+                moving forward.
+            </p>
+
+            <p>
+                BC Tech Staffing provides customized
+                workforce solutions that help businesses
+                manage labor demands, reduce recruiting
+                challenges and support operational growth.
+                Whether you need one skilled professional
+                or an entire project workforce, our team
+                works with you to develop a staffing
+                strategy aligned with your goals.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- QUICK SERVICE LINKS -->
+
+<div class="service-navigation">
+    <div class="container service-links">
+
+        <a href="#temporary">Temporary Staffing</a>
+        <a href="#temp-to-hire">Temp-to-Hire</a>
+        <a href="#direct-hire">Direct Hire</a>
+        <a href="#project-staffing">Project Staffing</a>
+        <a href="#recruitment">Recruitment & Support</a>
+
+    </div>
+</div>
+
+<!-- TEMPORARY STAFFING -->
+
+<section id="temporary">
+    <div class="container split">
+
+        <div>
+
+            <h2>Temporary Staffing</h2>
+
+            <p>
+                Maintain productivity and operational
+                flexibility with workforce support
+                designed around your changing business
+                demands.
+            </p>
+
+            <p>
+                Our temporary staffing solutions help
+                businesses manage short-term assignments,
+                seasonal increases, employee absences,
+                production demands and ongoing labor
+                requirements.
+            </p>
+
+            <ul class="benefits">
+
+                <li>Short-term and long-term assignments</li>
+                <li>Seasonal and peak production support</li>
+                <li>Flexible workforce adjustments</li>
+                <li>Recruitment and onboarding coordination</li>
+                <li>Payroll and employment administration</li>
+                <li>Ongoing assignment support</li>
+
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Temporary Employees
+            </a>
+
+        </div>
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1100&q=85"
+            alt="Warehouse and distribution workforce"
+            loading="lazy">
+
+    </div>
+</section>
+
+<!-- TEMP TO HIRE -->
+
+<section id="temp-to-hire" class="light-section">
+    <div class="container split">
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1100&q=85"
+            alt="Industrial manufacturing employees"
+            loading="lazy">
+
+        <div>
+
+            <h2>Temp-to-Hire</h2>
+
+            <p>
+                Make more informed hiring decisions by
+                evaluating employees within your actual
+                work environment before transitioning
+                them into permanent positions.
+            </p>
+
+            <p>
+                Our temp-to-hire solutions provide an
+                opportunity to assess performance,
+                reliability, technical abilities and
+                workplace compatibility while maintaining
+                flexibility throughout the hiring process.
+            </p>
+
+            <ul class="benefits">
+
+                <li>Evaluate employees on the job</li>
+                <li>Assess skills and workplace compatibility</li>
+                <li>Reduce permanent hiring uncertainty</li>
+                <li>Support long-term employee retention</li>
+                <li>Transition qualified employees to your team</li>
+
+            </ul>
+
+            <a href="request.html" class="button">
+                Discuss Temp-to-Hire Solutions
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- DIRECT HIRE -->
+
+<section id="direct-hire">
+    <div class="container split">
+
+        <div>
+
+            <h2>Direct Hire & Permanent Placement</h2>
+
+            <p>
+                Finding the right permanent employee
+                requires more than reviewing resumes.
+                It requires understanding your business,
+                technical requirements, workplace culture
+                and long-term objectives.
+            </p>
+
+            <p>
+                BC Tech Staffing provides targeted
+                recruitment solutions for businesses
+                seeking experienced professionals,
+                specialized skilled tradespeople and
+                leadership talent.
+            </p>
+
+            <ul class="benefits">
+
+                <li>Skilled trades and technical recruitment</li>
+                <li>Supervisory and management positions</li>
+                <li>Maintenance and operations professionals</li>
+                <li>Administrative and professional talent</li>
+                <li>Targeted candidate sourcing</li>
+                <li>Candidate evaluation and interview coordination</li>
+
+            </ul>
+
+            <a href="request.html" class="button">
+                Discuss Direct Hire Recruitment
+            </a>
+
+        </div>
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=85"
+            alt="Professional recruitment and business team"
+            loading="lazy">
+
+    </div>
+</section>
+
+<!-- PROJECT STAFFING -->
+
+<section id="project-staffing" class="light-section">
+    <div class="container split">
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85"
+            alt="Large-scale construction and infrastructure project"
+            loading="lazy">
+
+        <div>
+
+            <h2>Large-Scale & Project-Based Staffing</h2>
+
+            <p>
+                Complex projects require a workforce
+                partner capable of understanding
+                changing schedules, specialized labor
+                requirements and operational deadlines.
+            </p>
+
+            <p>
+                Our project-based staffing solutions
+                are designed to support contractors,
+                industrial facilities, manufacturers
+                and businesses managing workforce
+                demands across multiple locations.
+            </p>
+
+            <ul class="benefits">
+
+                <li>High-volume recruitment initiatives</li>
+                <li>Construction and infrastructure projects</li>
+                <li>Industrial expansions and facility startups</li>
+                <li>Shutdown and turnaround workforce support</li>
+                <li>Multi-location staffing coordination</li>
+                <li>Nationwide candidate sourcing</li>
+
+            </ul>
+
+            <a href="request.html" class="button">
+                Discuss Your Upcoming Project
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- RECRUITMENT AND SUPPORT -->
+
+<section id="recruitment">
+    <div class="container">
+
+        <h2>Comprehensive Recruitment & Workforce Support</h2>
+
+        <p>
+            Our approach extends beyond finding
+            candidates. We work with employers to
+            coordinate the staffing process from
+            initial recruitment through ongoing
+            workforce support.
+        </p>
+
+        <div class="support-grid">
+
+            <div class="support-item">
+
+                <h3>Candidate Sourcing</h3>
+
+                <p>
+                    Targeted recruitment strategies
+                    focused on your industry, location,
+                    position requirements and workforce
+                    objectives.
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h3>Screening & Evaluation</h3>
+
+                <p>
+                    Candidate interviews, experience
+                    evaluation and coordination of
+                    applicable background checks,
+                    drug screening and skills assessments
+                    based on assignment requirements.
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h3>Onboarding Coordination</h3>
+
+                <p>
+                    Employment documentation,
+                    onboarding communication and
+                    assignment preparation to support
+                    an organized employee transition.
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h3>Payroll Administration</h3>
+
+                <p>
+                    Payroll processing and applicable
+                    employment administration for
+                    staffing assignments under the
+                    agreed service arrangement.
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h3>Workforce Coordination</h3>
+
+                <p>
+                    Communication regarding staffing
+                    requirements, employee assignments,
+                    scheduling needs and changes in
+                    workforce demand.
+                </p>
+
+            </div>
+
+            <div class="support-item">
+
+                <h3>Dedicated Client Support</h3>
+
+                <p>
+                    Ongoing communication and
+                    relationship management focused
+                    on understanding your business
+                    and supporting your evolving needs.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="light-section">
+    <div class="container">
+
+        <h2>Industry-Focused Workforce Solutions</h2>
+
+        <p>
+            Our staffing services are tailored to
+            the workforce requirements of businesses
+            across multiple industries.
+        </p>
+
+        <div class="industry-grid">
+
+            <a class="industry-link"
+               href="industries.html#skilled-trades">
+                Skilled Trades
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#manufacturing">
+                Manufacturing
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#construction">
+                Construction & Infrastructure
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#warehouse">
+                Warehouse & Logistics
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#marine">
+                Marine & Shipyard
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#agriculture">
+                Agriculture & Food Production
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#hospitality">
+                Hospitality & Events
+            </a>
+
+            <a class="industry-link"
+               href="industries.html#professional">
+                Administrative & Professional
+            </a>
+
+        </div>
+
+        <a href="industries.html" class="button">
+            Explore Industries We Serve
+        </a>
+
+    </div>
+</section>
+
+<!-- CLIENT PARTNERSHIP -->
+
+<section>
+    <div class="container split">
+
+        <div>
+
+            <h2>More Than a Vendor. A Workforce Partner.</h2>
+
+            <p>
+                We understand that staffing decisions
+                directly impact productivity, operating
+                costs and business performance.
+            </p>
+
+            <p>
+                Our goal is to develop lasting
+                relationships with our clients by
+                understanding their operations,
+                communicating consistently and
+                adapting our services as their
+                workforce needs evolve.
+            </p>
+
+            <p>
+                From your first conversation with our
+                team through ongoing workforce support,
+                we are committed to providing a
+                professional and partnership-driven
+                staffing experience.
+            </p>
+
+            <a href="contact.html" class="button">
+                Connect With Our Team
+            </a>
+
+        </div>
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+            alt="Business professionals discussing workforce needs"
+            loading="lazy">
+
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+    <div class="container">
+
+        <h2>Let's Discuss Your Workforce Needs.</h2>
+
+        <p>
+            Whether you have an immediate hiring need,
+            an upcoming project or are evaluating
+            your current staffing strategy, our team
+            is ready to discuss how BC Tech Staffing
+            can support your organization.
+        </p>
+
+        <a href="request.html" class="button">
+            Request Talent
+        </a>
+
+        <a href="contact.html" class="button button-white">
+            Schedule a Consultation
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-company">
+
+                <a href="index.html">
+                    <img
+                        src="logo.jpg"
+                        class="footer-logo"
+                        alt="BC Tech Staffing">
+                </a>
+
+                <h3>Corporate Headquarters</h3>
+
+                <p>
+                    1805 Ruben M. Torres Blvd.<br>
+                    Suite B-21<br>
+                    Brownsville, TX 78521
+                </p>
+
+                <a href="tel:9565909085">
+                    956-590-9085
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+                <a href="industries.html">Industries</a>
+                <a href="locations.html">Locations</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+            <div>
+
+                <h3>Employers</h3>
+
+                <a href="services.html">Staffing Solutions</a>
+                <a href="services.html#temporary">Temporary Staffing</a>
+                <a href="services.html#direct-hire">Direct Hire</a>
+                <a href="request.html">Request Talent</a>
+
+            </div>
+
+            <div>
+
+                <h3>Job Seekers</h3>
+
+                <a href="careers.html">Careers</a>
+                <a href="jobs.html">Current Job Openings</a>
+                <a href="apply.html">Apply Now</a>
+                <a href="employees.html">Employee Resources</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                &copy; <span id="year">2026</span>
+                BC Tech Staffing. All rights reserved.
+            </span>
+
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="eeo.html">Equal Employment Opportunity</a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function () {
+
+    const isOpen = mainNav.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.innerHTML = isOpen ? "&#10005;" : "&#9776;";
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
