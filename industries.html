@@ -1,0 +1,1334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Industries We Serve | BC Tech Staffing</title>
+
+<meta name="description" content="Explore BC Tech Staffing's nationwide workforce solutions for skilled trades, manufacturing, construction, logistics, marine, agriculture, hospitality and professional industries.">
+
+<style>
+
+:root {
+    --navy: #123653;
+    --dark: #0c263c;
+    --blue: #176c9c;
+    --light: #f2f5f7;
+    --text: #344454;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1320px;
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--dark);
+    color: white;
+    font-size: 13px;
+    padding: 8px 0;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.top-bar a {
+    color: white;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e3e8ec;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 95px;
+    gap: 25px;
+}
+
+.logo img {
+    width: 210px;
+    max-height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.current {
+    color: var(--blue);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: var(--navy);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8,31,49,0.94),
+            rgba(8,31,49,0.40)
+        ),
+        url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2000&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.page-banner h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 0 0 14px;
+}
+
+.page-banner p {
+    font-size: 19px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    padding: 14px 0;
+    background: var(--light);
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--blue);
+}
+
+/* GENERAL CONTENT */
+
+section {
+    padding: 40px 0;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin: 18px 0 10px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.content-image {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    display: block;
+}
+
+.light-section {
+    background: var(--light);
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 4px 8px 4px 0;
+}
+
+.button:hover {
+    background: #10547c;
+}
+
+.button-white {
+    background: white;
+    color: var(--navy);
+}
+
+.button-white:hover {
+    background: #e5edf3;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+/* INDUSTRY DIRECTORY */
+
+.industry-directory {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.directory-item {
+    position: relative;
+    display: block;
+    height: 165px;
+    overflow: hidden;
+    background: var(--navy);
+}
+
+.directory-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.directory-item:hover img {
+    transform: scale(1.06);
+}
+
+.directory-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(10,35,55,0.88);
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* POSITION LISTS */
+
+.positions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 20px;
+    padding-left: 20px;
+    margin: 12px 0 22px;
+    font-size: 15px;
+}
+
+.positions li {
+    padding: 2px 0;
+}
+
+/* STAFFING OPTIONS */
+
+.staffing-options {
+    background: var(--navy);
+    color: white;
+    padding: 35px 0;
+}
+
+.staffing-options h2 {
+    color: white;
+    text-align: center;
+}
+
+.staffing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.staffing-item {
+    border-top: 1px solid #8297a8;
+    padding-top: 15px;
+}
+
+.staffing-item h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.staffing-item p {
+    font-size: 15px;
+}
+
+.staffing-item a {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: #d6e1ea;
+    padding: 38px 0 18px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-logo {
+    width: 190px;
+    max-height: 90px;
+    object-fit: contain;
+    background: white;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 16px;
+    margin: 0 0 15px;
+}
+
+footer a {
+    display: block;
+    color: #d6e1ea;
+    margin-bottom: 8px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #3c5265;
+    padding-top: 18px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1050px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        min-height: 80px;
+        padding: 10px 0;
+        gap: 0;
+    }
+
+    .logo img {
+        width: 175px;
+        max-height: 70px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 13px 0;
+        border-top: 1px solid #e3e8ec;
+    }
+
+    .industry-directory,
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        font-size: 11px;
+    }
+
+    .page-banner {
+        min-height: 280px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 28px 0;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .split,
+    .staffing-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .content-image {
+        height: 230px;
+    }
+
+    .industry-directory {
+        gap: 10px;
+    }
+
+    .directory-item {
+        height: 140px;
+    }
+
+    .directory-label {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .positions {
+        font-size: 14px;
+        gap: 5px 15px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .footer-company {
+        grid-column: 1 / -1;
+    }
+
+    .button {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container">
+        <span>Nationwide Workforce Solutions</span>
+        <a href="tel:9565909085">956-590-9085</a>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navigation">
+
+        <a href="index.html" class="logo">
+            <img src="logo.jpg" alt="BC Tech Staffing">
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-controls="mainNav"
+            aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="mainNav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Employers</a>
+            <a href="industries.html" class="current" aria-current="page">Industries</a>
+            <a href="careers.html">Job Seekers</a>
+            <a href="locations.html">Locations</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- PAGE BANNER -->
+
+<div class="page-banner">
+    <div class="container">
+
+        <h1>Industries We Serve</h1>
+
+        <p>
+            Specialized talent. Industry-focused recruitment.
+            Workforce solutions designed for your operations.
+        </p>
+
+        <a href="request.html" class="button">
+            Request Talent
+        </a>
+
+    </div>
+</div>
+
+<div class="breadcrumb">
+    <div class="container">
+        <a href="index.html">Home</a> / Industries
+    </div>
+</div>
+
+<!-- INDUSTRY DIRECTORY -->
+
+<section>
+    <div class="container">
+
+        <div class="introduction">
+
+            <h2>Industry Knowledge. Nationwide Capabilities.</h2>
+
+            <p>
+                Every industry presents unique workforce
+                challenges. BC Tech Staffing provides
+                recruitment and staffing solutions
+                designed around the technical requirements,
+                operational demands and hiring objectives
+                of your business.
+            </p>
+
+        </div>
+
+        <div class="industry-directory">
+
+            <a href="#skilled-trades" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80"
+                     alt="Skilled trades" loading="lazy">
+                <div class="directory-label">Skilled Trades</div>
+            </a>
+
+            <a href="#manufacturing" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=700&q=80"
+                     alt="Manufacturing" loading="lazy">
+                <div class="directory-label">Manufacturing</div>
+            </a>
+
+            <a href="#construction" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=80"
+                     alt="Construction" loading="lazy">
+                <div class="directory-label">Construction & Infrastructure</div>
+            </a>
+
+            <a href="#warehouse" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80"
+                     alt="Warehouse operations" loading="lazy">
+                <div class="directory-label">Warehouse & Logistics</div>
+            </a>
+
+            <a href="#marine" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=700&q=80"
+                     alt="Marine operations" loading="lazy">
+                <div class="directory-label">Marine & Shipyard</div>
+            </a>
+
+            <a href="#agriculture" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80"
+                     alt="Agriculture" loading="lazy">
+                <div class="directory-label">Agriculture & Food Production</div>
+            </a>
+
+            <a href="#hospitality" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80"
+                     alt="Hospitality" loading="lazy">
+                <div class="directory-label">Hospitality & Events</div>
+            </a>
+
+            <a href="#professional" class="directory-item">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80"
+                     alt="Professional office" loading="lazy">
+                <div class="directory-label">Administrative & Professional</div>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLED TRADES -->
+
+<section id="skilled-trades" class="light-section">
+    <div class="container split">
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85"
+             alt="Skilled industrial tradesperson"
+             loading="lazy">
+
+        <div>
+
+            <h2>Skilled Trades & Industrial Staffing</h2>
+
+            <p>
+                Specialized recruitment for industrial
+                contractors, fabrication facilities,
+                mechanical contractors, electrical
+                contractors and maintenance operations.
+                We focus on connecting employers with
+                candidates whose experience and
+                qualifications align with project
+                requirements.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Welders</li>
+                <li>Pipefitters</li>
+                <li>Electricians</li>
+                <li>Millwrights</li>
+                <li>Structural fitters</li>
+                <li>Fabricators</li>
+                <li>Machinists</li>
+                <li>HVAC technicians</li>
+                <li>Industrial mechanics</li>
+                <li>Maintenance technicians</li>
+                <li>Instrumentation technicians</li>
+                <li>Equipment operators</li>
+                <li>Riggers</li>
+                <li>Skilled trade helpers</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Skilled Trades Talent
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- MANUFACTURING -->
+
+<section id="manufacturing">
+    <div class="container split">
+
+        <div>
+
+            <h2>Manufacturing & Production</h2>
+
+            <p>
+                Workforce solutions for automotive
+                manufacturers, industrial production
+                facilities, fabrication shops, plastics
+                manufacturers and assembly operations.
+                We support businesses managing production
+                schedules, workforce expansion and
+                specialized technical hiring.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Production associates</li>
+                <li>Assembly technicians</li>
+                <li>Machine operators</li>
+                <li>CNC operators</li>
+                <li>Quality inspectors</li>
+                <li>Maintenance mechanics</li>
+                <li>Tool and die technicians</li>
+                <li>Material handlers</li>
+                <li>Industrial electricians</li>
+                <li>Production supervisors</li>
+                <li>Manufacturing technicians</li>
+                <li>Packaging associates</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Manufacturing Talent
+            </a>
+
+        </div>
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1100&q=85"
+             alt="Manufacturing production facility"
+             loading="lazy">
+
+    </div>
+</section>
+
+<!-- CONSTRUCTION -->
+
+<section id="construction" class="light-section">
+    <div class="container split">
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85"
+             alt="Commercial construction project"
+             loading="lazy">
+
+        <div>
+
+            <h2>Construction & Infrastructure</h2>
+
+            <p>
+                Project-based workforce solutions for
+                general contractors, subcontractors,
+                commercial construction, data centers,
+                industrial expansions and infrastructure
+                developments.
+            </p>
+
+            <p>
+                We support both skilled and general
+                labor requirements throughout various
+                phases of construction.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Commercial electricians</li>
+                <li>Electrical helpers</li>
+                <li>Plumbers</li>
+                <li>Pipefitters</li>
+                <li>Carpenters</li>
+                <li>Concrete workers</li>
+                <li>Equipment operators</li>
+                <li>General laborers</li>
+                <li>Mechanical technicians</li>
+                <li>Safety professionals</li>
+                <li>Project coordinators</li>
+                <li>Superintendents</li>
+                <li>Low-voltage technicians</li>
+                <li>Construction foremen</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Discuss Your Construction Project
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- WAREHOUSE -->
+
+<section id="warehouse">
+    <div class="container split">
+
+        <div>
+
+            <h2>Warehouse, Distribution & Logistics</h2>
+
+            <p>
+                Flexible workforce solutions for
+                distribution centers, third-party
+                logistics providers, fulfillment
+                operations, transportation companies
+                and industrial warehouses.
+            </p>
+
+            <p>
+                We help employers address fluctuating
+                inventory demands, seasonal increases
+                and ongoing operational requirements.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Forklift operators</li>
+                <li>Reach truck operators</li>
+                <li>Order selectors</li>
+                <li>Pickers and packers</li>
+                <li>Shipping clerks</li>
+                <li>Receiving clerks</li>
+                <li>Material handlers</li>
+                <li>Inventory associates</li>
+                <li>Loaders and unloaders</li>
+                <li>Warehouse supervisors</li>
+                <li>Logistics coordinators</li>
+                <li>General warehouse labor</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Warehouse Talent
+            </a>
+
+        </div>
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1100&q=85"
+             alt="Warehouse distribution center"
+             loading="lazy">
+
+    </div>
+</section>
+
+<!-- MARINE -->
+
+<section id="marine" class="light-section">
+    <div class="container split">
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1100&q=85"
+             alt="Marine shipping and port operations"
+             loading="lazy">
+
+        <div>
+
+            <h2>Marine, Shipyard & Port Operations</h2>
+
+            <p>
+                Workforce recruitment for shipyards,
+                marine contractors, port facilities,
+                terminal operators and industrial
+                businesses supporting maritime
+                operations.
+            </p>
+
+            <p>
+                Recruitment can be tailored to
+                assignment-specific requirements,
+                including applicable trade qualifications,
+                TWIC credentials and site-access
+                requirements.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Marine welders</li>
+                <li>Shipfitters</li>
+                <li>Pipe welders</li>
+                <li>Pipefitters</li>
+                <li>Marine electricians</li>
+                <li>Blasters and painters</li>
+                <li>Riggers</li>
+                <li>Industrial mechanics</li>
+                <li>Equipment operators</li>
+                <li>Shipyard helpers</li>
+                <li>Port general labor</li>
+                <li>TWIC-required personnel</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Marine Workforce Support
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- AGRICULTURE -->
+
+<section id="agriculture">
+    <div class="container split">
+
+        <div>
+
+            <h2>Agriculture & Food Production</h2>
+
+            <p>
+                Workforce solutions for agricultural
+                operations, growers, harvesting facilities,
+                food processing plants, packaging
+                facilities and cold-storage operations.
+            </p>
+
+            <p>
+                We support businesses with recruitment
+                strategies aligned with production
+                demands, shift requirements, workplace
+                conditions and applicable food safety
+                procedures.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Harvesters</li>
+                <li>Crop pickers</li>
+                <li>Food production associates</li>
+                <li>Processing line workers</li>
+                <li>Meat processing workers</li>
+                <li>Packaging associates</li>
+                <li>Sanitation workers</li>
+                <li>Forklift operators</li>
+                <li>Quality control associates</li>
+                <li>Maintenance technicians</li>
+                <li>Cold-storage personnel</li>
+                <li>Production supervisors</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Agriculture & Food Production Talent
+            </a>
+
+        </div>
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85"
+             alt="Agricultural production environment"
+             loading="lazy">
+
+    </div>
+</section>
+
+<!-- HOSPITALITY -->
+
+<section id="hospitality" class="light-section">
+    <div class="container split">
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85"
+             alt="Hospitality and restaurant environment"
+             loading="lazy">
+
+        <div>
+
+            <h2>Hospitality, Food Service & Events</h2>
+
+            <p>
+                Flexible staffing solutions for hotels,
+                restaurants, convention centers,
+                entertainment venues, catering companies
+                and special events.
+            </p>
+
+            <p>
+                From individual assignments to
+                high-volume event staffing, we help
+                businesses address changing service
+                demands and operational schedules.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Servers</li>
+                <li>Bussers</li>
+                <li>Dishwashers</li>
+                <li>Line cooks</li>
+                <li>Prep cooks</li>
+                <li>Banquet staff</li>
+                <li>Event staff</li>
+                <li>Concession workers</li>
+                <li>Housekeeping staff</li>
+                <li>Custodial personnel</li>
+                <li>Event setup crews</li>
+                <li>Guest service associates</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Hospitality & Event Staff
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PROFESSIONAL -->
+
+<section id="professional">
+    <div class="container split">
+
+        <div>
+
+            <h2>Administrative & Professional Staffing</h2>
+
+            <p>
+                Recruitment solutions for businesses
+                seeking dependable administrative,
+                technical, supervisory and professional
+                employees.
+            </p>
+
+            <p>
+                We work with employers to understand
+                position responsibilities, required
+                experience and organizational objectives
+                to support temporary and permanent
+                hiring needs.
+            </p>
+
+            <h3>Positions We Recruit For</h3>
+
+            <ul class="positions">
+                <li>Administrative assistants</li>
+                <li>Receptionists</li>
+                <li>Office coordinators</li>
+                <li>Customer service representatives</li>
+                <li>Data entry specialists</li>
+                <li>Accounting clerks</li>
+                <li>Payroll specialists</li>
+                <li>Human resources personnel</li>
+                <li>Recruiters</li>
+                <li>Operations coordinators</li>
+                <li>Project managers</li>
+                <li>Department supervisors</li>
+            </ul>
+
+            <a href="request.html" class="button">
+                Request Professional Talent
+            </a>
+
+        </div>
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+             alt="Professional office environment"
+             loading="lazy">
+
+    </div>
+</section>
+
+<!-- STAFFING OPTIONS -->
+
+<section class="staffing-options">
+    <div class="container">
+
+        <h2>Flexible Staffing Across Every Industry</h2>
+
+        <div class="staffing-grid">
+
+            <div class="staffing-item">
+
+                <h3>Temporary Staffing</h3>
+
+                <p>
+                    Flexible workforce support for
+                    changing demands, projects and
+                    operational requirements.
+                </p>
+
+                <a href="services.html#temporary">
+                    Learn More
+                </a>
+
+            </div>
+
+            <div class="staffing-item">
+
+                <h3>Temp-to-Hire</h3>
+
+                <p>
+                    Evaluate employees within your
+                    operations before making a
+                    permanent hiring decision.
+                </p>
+
+                <a href="services.html#temp-to-hire">
+                    Learn More
+                </a>
+
+            </div>
+
+            <div class="staffing-item">
+
+                <h3>Direct Hire</h3>
+
+                <p>
+                    Targeted recruitment for
+                    specialized, technical and
+                    permanent positions.
+                </p>
+
+                <a href="services.html#direct-hire">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CUSTOM SOLUTIONS -->
+
+<section>
+    <div class="container split">
+
+        <div>
+
+            <h2>Don't See Your Industry or Position?</h2>
+
+            <p>
+                Our recruitment capabilities are not
+                limited to the positions listed above.
+                Every organization has unique workforce
+                requirements, and we welcome the
+                opportunity to discuss specialized
+                hiring needs.
+            </p>
+
+            <p>
+                Whether you are planning a facility
+                expansion, launching a new project,
+                managing seasonal demands or seeking
+                specialized permanent talent, our team
+                can work with you to evaluate your
+                staffing requirements.
+            </p>
+
+            <a href="contact.html" class="button">
+                Speak With Our Team
+            </a>
+
+        </div>
+
+        <img class="content-image"
+             src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85"
+             alt="Business team discussing recruitment solutions"
+             loading="lazy">
+
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+    <div class="container">
+
+        <h2>Your Industry. Your Workforce. Our Commitment.</h2>
+
+        <p>
+            Partner with BC Tech Staffing for
+            customized workforce solutions designed
+            around your business, your projects
+            and your long-term goals.
+        </p>
+
+        <a href="request.html" class="button">
+            Request Talent
+        </a>
+
+        <a href="contact.html" class="button button-white">
+            Contact Our Team
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-company">
+
+                <a href="index.html">
+                    <img src="logo.jpg"
+                         class="footer-logo"
+                         alt="BC Tech Staffing">
+                </a>
+
+                <h3>Corporate Headquarters</h3>
+
+                <p>
+                    1805 Ruben M. Torres Blvd.<br>
+                    Suite B-21<br>
+                    Brownsville, TX 78521
+                </p>
+
+                <a href="tel:9565909085">
+                    956-590-9085
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+                <a href="industries.html">Industries</a>
+                <a href="locations.html">Locations</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+            <div>
+
+                <h3>Employers</h3>
+
+                <a href="services.html">Staffing Solutions</a>
+                <a href="services.html#temporary">Temporary Staffing</a>
+                <a href="services.html#direct-hire">Direct Hire</a>
+                <a href="request.html">Request Talent</a>
+
+            </div>
+
+            <div>
+
+                <h3>Job Seekers</h3>
+
+                <a href="careers.html">Careers</a>
+                <a href="jobs.html">Current Job Openings</a>
+                <a href="apply.html">Apply Now</a>
+                <a href="employees.html">Employee Resources</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                &copy; <span id="year">2026</span>
+                BC Tech Staffing. All rights reserved.
+            </span>
+
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="eeo.html">Equal Employment Opportunity</a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function () {
+
+    const isOpen = mainNav.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.innerHTML = isOpen ? "&#10005;" : "&#9776;";
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
