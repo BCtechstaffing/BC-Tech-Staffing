@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BC Tech Staffing provides nationwide staffing, skilled trades, industrial workforce and direct hire solutions.">
+<title>BC Tech Staffing | Nationwide Workforce Solutions</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #253746;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.top-bar {
+    background: #102d48;
+    color: white;
+    padding: 8px 6%;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.top-bar a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #123b60;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #173c5d;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #287da8;
+}
+
+.hero {
+    background:
+    linear-gradient(90deg, rgba(10,34,55,.92),
+    rgba(10,34,55,.30)),
+    url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2000&q=85');
+    background-position: center;
+    background-size: cover;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    padding: 55px 7%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin: 0 0 18px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 28px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #176d9d;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 4px 8px 4px 0;
+}
+
+.button:hover {
+    background: #10577e;
+}
+
+.button-light {
+    background: white;
+    color: #123b60;
+}
+
+.button-light:hover {
+    background: #e7edf2;
+}
+
+.section {
+    max-width: 1300px;
+    margin: auto;
+    padding: 38px 6%;
+}
+
+h2 {
+    color: #123b60;
+    font-size: 29px;
+    line-height: 1.25;
+    margin: 0 0 15px;
+}
+
+h3 {
+    color: #123b60;
+    margin: 10px 0;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.split img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.gray-section {
+    background: #f1f4f6;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service {
+    border-top: 3px solid #176d9d;
+    padding: 12px 0;
+}
+
+.service p {
+    font-size: 15px;
+}
+
+.industries {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.industry {
+    position: relative;
+    height: 205px;
+    overflow: hidden;
+    background: #173c5d;
+}
+
+.industry img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .3s;
+}
+
+.industry:hover img {
+    transform: scale(1.04);
+}
+
+.industry h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 15px;
+    background: rgba(10,34,55,.88);
+    color: white;
+    font-size: 17px;
+}
+
+.career-section {
+    background: #123b60;
+    color: white;
+}
+
+.career-section h2 {
+    color: white;
+}
+
+footer {
+    background: #0c243a;
+    color: #dce5ed;
+    padding: 35px 6% 18px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 17px;
+}
+
+footer a {
+    color: #dce5ed;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 7px;
+}
+
+.copyright {
+    border-top: 1px solid #395064;
+    padding-top: 18px;
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 35px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 28px 6%;
+    }
+
+    .split, .services, .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .industries {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .industry {
+        height: 170px;
+    }
+
+    .industry h3 {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <span>Nationwide Workforce Solutions</span>
+    <a href="tel:9565909085">956-590-9085</a>
+</div>
+
+<header>
+    <a class="logo" href="index.html">
+        BC TECH STAFFING
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Employers</a>
+        <a href="industries.html">Industries</a>
+        <a href="careers.html">Job Seekers</a>
+        <a href="locations.html">Locations</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>More Than Just Staffing.</h1>
+        <p>Connecting businesses with dependable talent and people with meaningful career opportunities nationwide.</p>
+
+        <a class="button" href="request.html">
+            Request Talent
+        </a>
+
+        <a class="button button-light" href="jobs.html">
+            Find a Job
+        </a>
+    </div>
+</section>
+
+<section class="section split">
+    <div>
+        <h2>Your Nationwide Workforce Partner</h2>
+
+        <p>At BC Tech Staffing, we understand that the success of your business depends on the people behind it.</p>
+
+        <p>We provide customized staffing solutions designed around your operational needs, workforce requirements and long-term business goals.</p>
+
+        <p>From individual placements to large-scale workforce projects, our team is committed to building lasting relationships with employers and job seekers.</p>
+
+        <a class="button" href="about.html">
+            About BC Tech Staffing
+        </a>
+    </div>
+
+    <img
+    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+    alt="Professional team collaborating in the workplace">
+</section>
+
+<div class="gray-section">
+<section class="section">
+    <h2>Staffing Solutions</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Temporary Staffing</h3>
+            <p>Flexible workforce solutions to support projects, seasonal demands and changing production requirements.</p>
+        </div>
+
+        <div class="service">
+            <h3>Temp-to-Hire</h3>
+            <p>Evaluate employees within your operation before making a permanent hiring decision.</p>
+        </div>
+
+        <div class="service">
+            <h3>Direct Hire</h3>
+            <p>Connect with qualified professionals and skilled talent for permanent positions within your organization.</p>
+        </div>
+    </div>
+
+    <a class="button" href="services.html">
+        Explore Our Services
+    </a>
+</section>
+</div>
+
+<section class="section">
+    <h2>Industries We Serve</h2>
+
+    <p>Workforce solutions tailored to the industries that keep businesses and communities moving.</p>
+
+    <div class="industries">
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80"
+            alt="Industrial skilled trades">
+            <h3>Skilled Trades</h3>
+        </a>
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80"
+            alt="Manufacturing operations">
+            <h3>Manufacturing</h3>
+        </a>
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+            alt="Commercial construction">
+            <h3>Construction</h3>
+        </a>
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+            alt="Warehouse and distribution">
+            <h3>Warehouse & Logistics</h3>
+        </a>
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+            alt="Agricultural operations">
+            <h3>Agriculture & Food Production</h3>
+        </a>
+
+        <a class="industry" href="industries.html">
+            <img loading="lazy"
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+            alt="Hospitality operations">
+            <h3>Hospitality & Events</h3>
+        </a>
+
+    </div>
+
+    <p>
+        <a class="button" href="industries.html">
+            View All Industries
+        </a>
+    </p>
+</section>
+
+<div class="career-section">
+<section class="section split">
+    <div>
+        <h2>Looking for Your Next Opportunity?</h2>
+
+        <p>Whether you're an experienced professional, a skilled tradesperson or looking to start a new career, BC Tech Staffing is here to help.</p>
+
+        <a class="button button-light" href="jobs.html">
+            View Current Job Openings
+        </a>
+    </div>
+
+    <div>
+        <h2>Build Your Workforce</h2>
+
+        <p>Partner with a staffing company that understands your industry, your business and the importance of dependable talent.</p>
+
+        <a class="button button-light" href="request.html">
+            Connect With Our Team
+        </a>
+    </div>
+</section>
+</div>
+
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h3>BC Tech Staffing</h3>
+            <p>More Than Just Staffing.</p>
+
+            <strong>Corporate Headquarters</strong>
+
+            <p>
+                1805 Ruben M. Torres Blvd.<br>
+                Suite B-21<br>
+                Brownsville, TX 78521
+            </p>
+
+            <a href="tel:9565909085">
+                956-590-9085
+            </a>
+        </div>
+
+        <div>
+            <h3>Employers</h3>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Staffing Solutions</a>
+            <a href="industries.html">Industries</a>
+            <a href="request.html">Request Talent</a>
+            <a href="locations.html">Locations</a>
+        </div>
+
+        <div>
+            <h3>Job Seekers</h3>
+            <a href="jobs.html">Current Job Openings</a>
+            <a href="apply.html">Apply Now</a>
+            <a href="employees.html">Employee Resources</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        &copy; 2026 BC Tech Staffing. All rights reserved.
+        <br>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="eeo.html">Equal Employment Opportunity</a>
+    </div>
+</footer>
+
+</body>
+</html>
