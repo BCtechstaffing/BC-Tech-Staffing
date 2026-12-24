@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | BC Tech Staffing</title>
+
+<meta name="description" content="Learn about BC Tech Staffing, a nationwide workforce solutions provider committed to building lasting relationships with employers and job seekers.">
+
+<style>
+
+:root {
+    --navy: #123653;
+    --dark: #0c263c;
+    --blue: #176c9c;
+    --light: #f2f5f7;
+    --text: #344454;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1320px;
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    background: var(--dark);
+    color: white;
+    font-size: 13px;
+    padding: 8px 0;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.top-bar a {
+    color: white;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e3e8ec;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 95px;
+    gap: 25px;
+}
+
+.logo img {
+    width: 210px;
+    max-height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.current {
+    color: var(--blue);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: var(--navy);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    min-height: 290px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8,31,49,0.94),
+            rgba(8,31,49,0.45)
+        ),
+        url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.page-banner h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.page-banner p {
+    font-size: 19px;
+    max-width: 650px;
+    margin: 0;
+}
+
+/* BREADCRUMBS */
+
+.breadcrumb {
+    padding: 14px 0;
+    background: var(--light);
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--blue);
+}
+
+/* GENERAL CONTENT */
+
+section {
+    padding: 40px 0;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+h3 {
+    color: var(--navy);
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.content-image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--blue);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 4px 8px 4px 0;
+}
+
+.button:hover {
+    background: #10547c;
+}
+
+.button-white {
+    background: white;
+    color: var(--navy);
+}
+
+.button-white:hover {
+    background: #e5edf3;
+}
+
+/* MISSION */
+
+.mission {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.mission h2 {
+    color: white;
+}
+
+.mission p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* CORE VALUES */
+
+.values {
+    background: var(--light);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.value {
+    border-top: 3px solid var(--blue);
+    padding-top: 18px;
+}
+
+.value p {
+    font-size: 15px;
+}
+
+/* OUR APPROACH */
+
+.approach-list {
+    padding-left: 20px;
+    margin: 18px 0 24px;
+}
+
+.approach-list li {
+    padding: 5px 0;
+}
+
+/* NATIONWIDE COVERAGE */
+
+.coverage {
+    background: var(--light);
+}
+
+.coverage-image {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta p {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: #d6e1ea;
+    padding: 38px 0 18px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-logo {
+    width: 190px;
+    max-height: 90px;
+    object-fit: contain;
+    background: white;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: block;
+    color: #d6e1ea;
+    margin-bottom: 8px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #3c5265;
+    padding-top: 18px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.footer-bottom a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+/* MOBILE */
+
+@media (max-width: 1050px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        min-height: 80px;
+        padding: 10px 0;
+        gap: 0;
+    }
+
+    .logo img {
+        width: 175px;
+        max-height: 70px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 13px 0;
+        border-top: 1px solid #e3e8ec;
+    }
+
+    .values-grid,
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        font-size: 11px;
+    }
+
+    .page-banner {
+        min-height: 230px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 28px 0;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .split {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .content-image,
+    .coverage-image {
+        height: 230px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .value h3 {
+        font-size: 18px;
+    }
+
+    .mission p {
+        font-size: 16px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .footer-company {
+        grid-column: 1 / -1;
+    }
+
+    .button {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+    <div class="container">
+        <span>Nationwide Workforce Solutions</span>
+        <a href="tel:9565909085">956-590-9085</a>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navigation">
+
+        <a href="index.html" class="logo">
+            <img src="logo.jpg" alt="BC Tech Staffing">
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation"
+            aria-controls="mainNav"
+            aria-expanded="false">
+            &#9776;
+        </button>
+
+        <nav id="mainNav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="current" aria-current="page">About Us</a>
+            <a href="services.html">Employers</a>
+            <a href="industries.html">Industries</a>
+            <a href="careers.html">Job Seekers</a>
+            <a href="locations.html">Locations</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- PAGE BANNER -->
+
+<div class="page-banner">
+    <div class="container">
+
+        <h1>About BC Tech Staffing</h1>
+
+        <p>
+            Built on relationships. Driven by people.
+            Committed to your success.
+        </p>
+
+    </div>
+</div>
+
+<!-- BREADCRUMBS -->
+
+<div class="breadcrumb">
+    <div class="container">
+        <a href="index.html">Home</a> / About Us
+    </div>
+</div>
+
+<!-- WHO WE ARE -->
+
+<section>
+    <div class="container split">
+
+        <div>
+
+            <h2>More Than Just Staffing</h2>
+
+            <p>
+                BC Tech Staffing is a nationwide workforce
+                solutions provider dedicated to connecting
+                businesses with dependable talent and
+                individuals with meaningful employment
+                opportunities.
+            </p>
+
+            <p>
+                We believe staffing is about more than
+                filling positions. It is about understanding
+                people, building trust and developing
+                partnerships that contribute to the
+                long-term success of our clients and
+                employees.
+            </p>
+
+            <p>
+                From skilled trades and industrial
+                operations to manufacturing, construction,
+                logistics and professional environments,
+                our team provides workforce solutions
+                tailored to the unique needs of each
+                organization.
+            </p>
+
+        </div>
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85"
+            alt="Industrial professionals working together"
+            loading="lazy">
+
+    </div>
+</section>
+
+<!-- OUR MISSION -->
+
+<section class="mission">
+    <div class="container">
+
+        <h2>Our Mission</h2>
+
+        <p>
+            To create lasting workforce partnerships
+            by connecting businesses with the right
+            people, providing meaningful employment
+            opportunities and delivering dependable
+            staffing solutions through integrity,
+            accountability and exceptional service.
+        </p>
+
+    </div>
+</section>
+
+<!-- OUR APPROACH -->
+
+<section>
+    <div class="container split">
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=85"
+            alt="Recruitment professionals collaborating"
+            loading="lazy">
+
+        <div>
+
+            <h2>A Partnership-Driven Approach</h2>
+
+            <p>
+                Every business operates differently.
+                That is why we take the time to understand
+                your organization, workplace environment,
+                operational challenges and workforce goals.
+            </p>
+
+            <p>
+                Rather than offering a one-size-fits-all
+                approach, we work alongside our clients
+                to develop staffing strategies that
+                support their specific needs.
+            </p>
+
+            <ul class="approach-list">
+
+                <li>Customized workforce solutions</li>
+
+                <li>Dedicated client communication</li>
+
+                <li>Industry-focused recruiting</li>
+
+                <li>Flexible staffing arrangements</li>
+
+                <li>Ongoing workforce support</li>
+
+                <li>Long-term business relationships</li>
+
+            </ul>
+
+            <a href="services.html" class="button">
+                Explore Our Staffing Solutions
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- CORE VALUES -->
+
+<section class="values">
+    <div class="container">
+
+        <h2>Our Core Values</h2>
+
+        <p>
+            The principles that guide our relationships,
+            decisions and commitment to service.
+        </p>
+
+        <div class="values-grid">
+
+            <div class="value">
+
+                <h3>Integrity</h3>
+
+                <p>
+                    We believe in honest communication,
+                    transparency and conducting business
+                    with professionalism and respect.
+                </p>
+
+            </div>
+
+            <div class="value">
+
+                <h3>Accountability</h3>
+
+                <p>
+                    We take responsibility for our
+                    commitments and strive to deliver
+                    dependable service to every client
+                    and employee.
+                </p>
+
+            </div>
+
+            <div class="value">
+
+                <h3>Relationships</h3>
+
+                <p>
+                    We focus on building lasting
+                    partnerships rather than simply
+                    completing transactions.
+                </p>
+
+            </div>
+
+            <div class="value">
+
+                <h3>Excellence</h3>
+
+                <p>
+                    We continuously work to improve
+                    our processes, service and the
+                    experience of those we serve.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EMPLOYEE COMMITMENT -->
+
+<section>
+    <div class="container split">
+
+        <div>
+
+            <h2>People Are at the Center of What We Do</h2>
+
+            <p>
+                Behind every successful business is
+                a workforce of dedicated individuals.
+                We recognize the importance of connecting
+                people with opportunities that align
+                with their skills, experience and goals.
+            </p>
+
+            <p>
+                Our commitment extends beyond recruitment.
+                We strive to provide clear communication,
+                professional support and a positive
+                employment experience throughout the
+                staffing process.
+            </p>
+
+            <p>
+                Whether someone is entering the workforce,
+                advancing their career or seeking a new
+                opportunity, we are here to help connect
+                them with their next step.
+            </p>
+
+            <a href="jobs.html" class="button">
+                Explore Career Opportunities
+            </a>
+
+        </div>
+
+        <img
+            class="content-image"
+            src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1100&q=85"
+            alt="Employees working in an industrial environment"
+            loading="lazy">
+
+    </div>
+</section>
+
+<!-- NATIONWIDE REACH -->
+
+<section class="coverage">
+    <div class="container split">
+
+        <img
+            class="coverage-image"
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1100&q=85"
+            alt="Commercial business district"
+            loading="lazy">
+
+        <div>
+
+            <h2>Texas Roots. Nationwide Reach.</h2>
+
+            <p>
+                Headquartered in Brownsville, Texas,
+                with an additional office in San Antonio,
+                BC Tech Staffing supports businesses
+                throughout Texas and across the United States.
+            </p>
+
+            <p>
+                Our service areas include Houston,
+                Dallas, Austin, San Antonio, the Rio
+                Grande Valley and nationwide workforce
+                projects.
+            </p>
+
+            <p>
+                Whether your organization operates
+                from a single location or manages
+                projects across multiple states,
+                we are committed to supporting
+                your workforce needs.
+            </p>
+
+            <a href="locations.html" class="button">
+                Explore Our Locations
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+    <div class="container">
+
+        <h2>Let's Build Something Together.</h2>
+
+        <p>
+            Whether you are looking for a trusted
+            staffing partner or your next career
+            opportunity, BC Tech Staffing is ready
+            to connect with you.
+        </p>
+
+        <a href="request.html" class="button">
+            Request Talent
+        </a>
+
+        <a href="contact.html" class="button button-white">
+            Contact Our Team
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-company">
+
+                <a href="index.html">
+                    <img
+                        src="logo.jpg"
+                        class="footer-logo"
+                        alt="BC Tech Staffing">
+                </a>
+
+                <h3>Corporate Headquarters</h3>
+
+                <p>
+                    1805 Ruben M. Torres Blvd.<br>
+                    Suite B-21<br>
+                    Brownsville, TX 78521
+                </p>
+
+                <a href="tel:9565909085">
+                    956-590-9085
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Company</h3>
+
+                <a href="about.html">About Us</a>
+                <a href="industries.html">Industries</a>
+                <a href="locations.html">Locations</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+            <div>
+
+                <h3>Employers</h3>
+
+                <a href="services.html">Staffing Solutions</a>
+                <a href="services.html#temporary">Temporary Staffing</a>
+                <a href="services.html#direct-hire">Direct Hire</a>
+                <a href="request.html">Request Talent</a>
+
+            </div>
+
+            <div>
+
+                <h3>Job Seekers</h3>
+
+                <a href="careers.html">Careers</a>
+                <a href="jobs.html">Current Job Openings</a>
+                <a href="apply.html">Apply Now</a>
+                <a href="employees.html">Employee Resources</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                &copy; <span id="year">2026</span>
+                BC Tech Staffing. All rights reserved.
+            </span>
+
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="eeo.html">Equal Employment Opportunity</a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function () {
+
+    const isOpen = mainNav.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    menuToggle.innerHTML = isOpen ? "&#10005;" : "&#9776;";
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
