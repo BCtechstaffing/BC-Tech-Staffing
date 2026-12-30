@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | BC Tech Staffing</title>
+    <meta name="description" content="Apply for employment opportunities with BC Tech Staffing. Submit your qualifications, experience and employment preferences to our recruitment team.">
+    <meta name="theme-color" content="#123653">
+    <link rel="icon" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="routing.js" defer></script>
+
+    <style>
+        .application-section {
+            margin-bottom:30px;
+            padding-bottom:25px;
+            border-bottom:1px solid #dce4e9;
+        }
+
+        .application-section h3 {
+            color:#123653;
+            margin-bottom:8px;
+        }
+
+        .application-grid {
+            display:grid;
+            grid-template-columns:repeat(2,minmax(0,1fr));
+            gap:18px;
+        }
+
+        .application-full {
+            grid-column:1 / -1;
+        }
+
+        .application-checks {
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:8px;
+        }
+
+        .application-checks label {
+            display:flex;
+            align-items:center;
+            gap:8px;
+            font-weight:normal;
+        }
+
+        .application-checks input {
+            width:auto;
+            margin:0;
+        }
+
+        .application-note {
+            background:#eef4f8;
+            border-left:4px solid #176c9c;
+            padding:18px;
+            border-radius:4px;
+            margin:18px 0;
+        }
+
+        .application-consent {
+            display:flex;
+            align-items:flex-start;
+            gap:10px;
+            font-weight:normal;
+        }
+
+        .application-consent input {
+            width:auto;
+            margin-top:5px;
+            flex-shrink:0;
+        }
+
+        .required {
+            color:#a12626;
+        }
+
+        @media(max-width:600px) {
+            .application-grid {
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" style="--photo:url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1800&q=85');">
+    <div>
+        <span class="eyebrow">Employment Application</span>
+        <h1>Take the First Step.</h1>
+        <p>Your next opportunity begins here. Tell us about your experience, qualifications and career goals.</p>
+        <a class="btn" href="#application">Start Your Application</a>
+        <a class="btn btn-outline" href="jobs.html">View Current Openings</a>
+    </div>
+</section>
+
+<!-- APPLICATION INTRODUCTION -->
+
+<section class="section">
+    <div style="max-width:850px;margin:auto;text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Join Our Talent Network</span>
+        <h2>Let's Find Your Next Opportunity.</h2>
+        <p>Whether you are applying for a specific position or submitting a general application, we welcome the opportunity to learn more about your qualifications and employment preferences.</p>
+        <p>Complete the information below to connect with the appropriate BC Tech Staffing recruitment team.</p>
+    </div>
+</section>
+
+<!-- APPLICATION FORM -->
+
+<section class="section" id="application" style="background:#f2f5f7;">
+
+    <div style="text-align:center;">
+        <h2>Employment Application</h2>
+        <p>Fields marked with an asterisk (*) are required.</p>
+    </div>
+
+    <form data-bc-form data-inquiry="Job Application" id="employment-application">
+
+        <input type="hidden" name="job_reference" id="job-reference">
+
+        <!-- POSITION INFORMATION -->
+
+        <div class="application-section">
+
+            <h3>01. Position Information</h3>
+            <p>Tell us which position you are interested in and where you would prefer to work.</p>
+
+            <div class="application-grid">
+
+                <div class="application-full">
+                    <label for="position">Position Applying For <span class="required">*</span></label>
+                    <select id="position" name="position" required>
+                        <option value="General Application">General Application - Open to Opportunities</option>
+                    </select>
+                </div>
+
+                <div class="application-full">
+                    <label for="category">Preferred Career Category</label>
+                    <select id="category" name="category">
+                        <option value="">Select a Career Category</option>
+                        <option value="General Labor &amp; Production">General Labor &amp; Production</option>
+                        <option value="Skilled Trades">Skilled Trades</option>
+                        <option value="Warehouse &amp; Logistics">Warehouse &amp; Logistics</option>
+                        <option value="Food Processing &amp; Agriculture">Food Processing &amp; Agriculture</option>
+                        <option value="Administrative &amp; Office">Administrative &amp; Office</option>
+                        <option value="Engineering &amp; Technical">Engineering &amp; Technical</option>
+                        <option value="Professional &amp; Executive">Professional &amp; Executive</option>
+                        <option value="Hospitality &amp; Events">Hospitality &amp; Events</option>
+                        <option value="Other">Other</option>
+                        <option value="Open to Opportunities">Open to Opportunities</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="work-city">Preferred Work City <span class="required">*</span></label>
+                    <input type="text" id="work-city" name="location" placeholder="Houston" required>
+                </div>
+
+                <div>
+                    <label for="work-state">Preferred Work State <span class="required">*</span></label>
+                    <input type="text" id="work-state" name="work_state" placeholder="TX" maxlength="30" required>
+                </div>
+
+                <div>
+                    <label for="work-zip">Preferred Work ZIP Code <span class="required">*</span></label>
+                    <input type="text" id="work-zip" name="zip" placeholder="77001" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="Enter a valid five-digit ZIP code" required>
+                </div>
+
+                <div>
+                    <label for="relocation">Willing to Travel or Relocate?</label>
+                    <select id="relocation" name="travel_relocation">
+                        <option value="">Select an Option</option>
+                        <option value="Local Opportunities Only">Local Opportunities Only</option>
+                        <option value="Willing to Travel">Willing to Travel</option>
+                        <option value="Willing to Relocate">Willing to Relocate</option>
+                        <option value="Open to Both">Open to Both</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="application-note">
+                <strong>Preferred Work Location</strong>
+                <p style="margin-bottom:0;">Enter the ZIP code of the area where you want to work, not necessarily where you currently live. This helps direct your application to the appropriate recruitment team.</p>
+            </div>
+
+        </div>
+
+        <!-- PERSONAL INFORMATION -->
+
+        <div class="application-section">
+
+            <h3>02. Candidate Information</h3>
+            <p>Please provide accurate contact information so our recruitment team can reach you.</p>
+
+            <div class="application-grid">
+
+                <div>
+                    <label for="first-name">First Name <span class="required">*</span></label>
+                    <input type="text" id="first-name" name="first_name" autocomplete="given-name" required>
+                </div>
+
+                <div>
+                    <label for="last-name">Last Name <span class="required">*</span></label>
+                    <input type="text" id="last-name" name="last_name" autocomplete="family-name" required>
+                </div>
+
+                <div>
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(555) 555-5555" required>
+                </div>
+
+                <div>
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div>
+                    <label for="current-city">Current City <span class="required">*</span></label>
+                    <input type="text" id="current-city" name="current_city" required>
+                </div>
+
+                <div>
+                    <label for="current-state">Current State <span class="required">*</span></label>
+                    <input type="text" id="current-state" name="current_state" required>
+                </div>
+
+                <div class="application-full">
+                    <label for="preferred-contact">Preferred Contact Method</label>
+                    <select id="preferred-contact" name="preferred_contact">
+                        <option value="Either">Phone or Email</option>
+                        <option value="Phone Call">Phone Call</option>
+                        <option value="Text Message">Text Message</option>
+                        <option value="Email">Email</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- EMPLOYMENT PREFERENCES -->
+
+        <div class="application-section">
+
+            <h3>03. Employment Preferences</h3>
+            <p>Help us understand your availability and preferred employment arrangements.</p>
+
+            <label>Employment Types of Interest</label>
+
+            <div class="application-checks">
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Full-Time">
+                    Full-Time
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Part-Time">
+                    Part-Time
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Temporary">
+                    Temporary
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Temp-to-Hire">
+                    Temp-to-Hire
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Direct Hire">
+                    Direct Hire
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Contract">
+                    Contract
+                </label>
+
+                <label>
+                    <input type="checkbox" name="employment_preferences" value="Open to Any">
+                    Open to Any
+                </label>
+
+            </div>
+
+            <label style="margin-top:25px;">Shift Availability</label>
+
+            <div class="application-checks">
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Day Shift">
+                    Day Shift
+                </label>
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Evening Shift">
+                    Evening Shift
+                </label>
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Night Shift">
+                    Night Shift
+                </label>
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Weekends">
+                    Weekends
+                </label>
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Overtime">
+                    Available for Overtime
+                </label>
+
+                <label>
+                    <input type="checkbox" name="shift_availability" value="Flexible">
+                    Flexible Availability
+                </label>
+
+            </div>
+
+            <div class="application-grid" style="margin-top:20px;">
+
+                <div>
+                    <label for="start-date">Earliest Available Start Date</label>
+                    <input type="date" id="start-date" name="available_start_date">
+                </div>
+
+                <div>
+                    <label for="desired-pay">Desired Compensation</label>
+                    <input type="text" id="desired-pay" name="desired_compensation" placeholder="Hourly rate or annual salary">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- EXPERIENCE AND QUALIFICATIONS -->
+
+        <div class="application-section">
+
+            <h3>04. Experience &amp; Qualifications</h3>
+            <p>Tell us about your professional background, relevant skills and qualifications.</p>
+
+            <div class="application-grid">
+
+                <div>
+                    <label for="experience-years">Relevant Work Experience</label>
+                    <select id="experience-years" name="years_of_experience">
+                        <option value="">Select Experience Level</option>
+                        <option value="Entry-Level">Entry-Level / No Experience</option>
+                        <option value="Less Than 1 Year">Less Than 1 Year</option>
+                        <option value="1-2 Years">1-2 Years</option>
+                        <option value="3-5 Years">3-5 Years</option>
+                        <option value="6-10 Years">6-10 Years</option>
+                        <option value="More Than 10 Years">More Than 10 Years</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="authorization">Are you legally authorized to work in the United States? <span class="required">*</span></label>
+                    <select id="authorization" name="work_authorization" required>
+                        <option value="">Select an Answer</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div class="application-full">
+                    <label for="experience">Relevant Work Experience</label>
+                    <textarea id="experience" name="work_experience" rows="5" maxlength="1500" placeholder="Tell us about your previous positions, responsibilities and relevant industry experience."></textarea>
+                </div>
+
+                <div class="application-full">
+                    <label for="skills">Skills &amp; Technical Qualifications</label>
+                    <textarea id="skills" name="skills" rows="4" maxlength="1000" placeholder="Equipment operation, welding, manufacturing, administrative skills, management experience or other qualifications."></textarea>
+                </div>
+
+                <div class="application-full">
+                    <label for="certifications">Certifications &amp; Licenses</label>
+                    <textarea id="certifications" name="certifications" rows="3" maxlength="700" placeholder="TWIC, OSHA, forklift training, electrical licenses, welding certifications or other applicable credentials. Do not enter credential numbers."></textarea>
+                </div>
+
+                <div class="application-full">
+                    <label for="additional-information">Additional Information</label>
+                    <textarea id="additional-information" name="additional_information" rows="4" maxlength="700" placeholder="Anything else you would like our recruitment team to know."></textarea>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RESUME -->
+
+        <div class="application-section">
+
+            <h3>05. Resume &amp; Supporting Documents</h3>
+
+            <p>Applicants are encouraged to provide an updated resume when available. Certain professional, management and technical positions may require a resume.</p>
+
+            <div class="application-note">
+
+                <strong>How to Include Your Resume</strong>
+
+                <ol style="padding-left:22px;">
+                    <li>Complete this employment application.</li>
+                    <li>Select Prepare My Application below.</li>
+                    <li>Your email application draft will open.</li>
+                    <li>Attach your resume as a PDF or Word document.</li>
+                    <li>Review your information and send the email.</li>
+                </ol>
+
+                <p style="margin-bottom:0;">Your application is not delivered until you send the email.</p>
+
+            </div>
+
+            <label for="resume-status">Resume Availability</label>
+
+            <select id="resume-status" name="resume_availability">
+                <option value="Will Attach Resume">I will attach my resume to the email</option>
+                <option value="Resume Available Upon Request">I can provide a resume upon request</option>
+                <option value="No Resume Available">I do not currently have a resume</option>
+            </select>
+
+            <p style="font-size:13px;color:#637687;">Do not attach Social Security cards, driver's licenses, passports, banking information or other sensitive identification documents to this initial application.</p>
+
+        </div>
+
+        <!-- ACKNOWLEDGMENT -->
+
+        <div class="application-section">
+
+            <h3>06. Applicant Acknowledgment</h3>
+
+            <p>Please review the following information before preparing your application.</p>
+
+            <label class="application-consent">
+                <input type="checkbox" name="information_accuracy" value="Agreed" required>
+                <span>I certify that the information provided in this application is accurate to the best of my knowledge. <span class="required">*</span></span>
+            </label>
+
+            <label class="application-consent">
+                <input type="checkbox" name="recruitment_contact_consent" value="Agreed" required>
+                <span>I authorize BC Tech Staffing to contact me regarding this application and relevant employment opportunities using the contact information provided. <span class="required">*</span></span>
+            </label>
+
+            <label class="application-consent">
+                <input type="checkbox" name="employment_acknowledgment" value="Agreed" required>
+                <span>I understand that submitting an application does not guarantee an interview, assignment or employment. <span class="required">*</span></span>
+            </label>
+
+            <label class="application-consent">
+                <input type="checkbox" name="privacy_acknowledgment" value="Agreed" required>
+                <span>I acknowledge the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and understand how my application information may be used for recruitment purposes. <span class="required">*</span></span>
+            </label>
+
+        </div>
+
+        <!-- SUBMIT APPLICATION -->
+
+        <div style="text-align:center;">
+
+            <button type="submit" class="btn" style="width:100%;font-size:17px;padding:16px;">
+                Prepare My Application
+            </button>
+
+            <p class="status" id="application-status" role="status" aria-live="polite"></p>
+
+            <p style="font-size:13px;color:#637687;">Your application will be prepared in your email application and directed to the appropriate recruitment department based on your preferred work ZIP code. You must send the email to complete your application.</p>
+
+        </div>
+
+    </form>
+
+</section>
+
+<!-- APPLICATION SUPPORT -->
+
+<section class="section">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Application Assistance</span>
+        <h2>Need Help Applying?</h2>
+        <p>Our recruitment team is available to assist with employment inquiries and application questions.</p>
+    </div>
+
+    <div class="grid">
+
+        <article>
+            <h3>Brownsville Recruiting</h3>
+            <p>For employment opportunities in Brownsville and surrounding communities.</p>
+            <p style="font-size:25px;font-weight:bold;">
+                <a href="tel:+19565909085">956-590-9085</a>
+            </p>
+            <a class="btn" href="tel:+19565909085">Call Brownsville</a>
+        </article>
+
+        <article>
+            <h3>Regional &amp; Nationwide Recruiting</h3>
+            <p>For employment opportunities outside the Brownsville service territory.</p>
+            <p style="font-size:25px;font-weight:bold;">
+                <a href="tel:+12109908186">210-990-8186</a>
+            </p>
+            <a class="btn" href="tel:+12109908186">Call Recruiting</a>
+        </article>
+
+    </div>
+
+    <div style="text-align:center;margin-top:25px;">
+        <a class="btn btn-outline" href="contact.html?inquiry=Job%20Seeker%20Inquiry">Contact Recruiting</a>
+        <a class="btn btn-outline" href="contact.html?inquiry=Application%20Status">Check Application Status</a>
+    </div>
+
+</section>
+
+<!-- EQUAL EMPLOYMENT OPPORTUNITY -->
+
+<section class="section" style="background:#f2f5f7;">
+
+    <div style="max-width:850px;margin:auto;text-align:center;">
+
+        <span class="eyebrow" style="color:#176c9c;">Equal Employment Opportunity</span>
+
+        <h2>Opportunity for Qualified Candidates.</h2>
+
+        <p>BC Tech Staffing is committed to equal employment opportunity and fair recruitment practices without unlawful discrimination.</p>
+
+        <p>Employment decisions are based on qualifications, experience, legitimate job requirements and applicable law.</p>
+
+        <p>If you require a reasonable accommodation during the application process, please contact our recruitment team.</p>
+
+        <a class="btn btn-outline" href="eeo.html">Equal Employment Opportunity Statement</a>
+
+    </div>
+
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="cta">
+
+    <span class="eyebrow">Your Future Starts Here</span>
+
+    <h2>More Than a Job. Your Next Opportunity.</h2>
+
+    <p>Explore our available positions and discover where your career could take you.</p>
+
+    <a class="btn btn-white" href="jobs.html">Search Current Openings</a>
+
+    <a class="btn btn-outline" href="careers.html">Career Resources</a>
+
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<!-- AUTOMATIC JOB SELECTION -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const params = new URLSearchParams(window.location.search);
+
+    const position = document.getElementById("position");
+    const category = document.getElementById("category");
+    const workCity = document.getElementById("work-city");
+    const workState = document.getElementById("work-state");
+    const workZip = document.getElementById("work-zip");
+    const jobReference = document.getElementById("job-reference");
+
+    let availableJobs = [];
+
+    function today() {
+
+        const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Chicago",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        }).formatToParts(new Date());
+
+        const get = type => parts.find(part => part.type === type).value;
+
+        return get("year") + "-" + get("month") + "-" + get("day");
+    }
+
+    function fillLocation(location) {
+
+        if (!location) return;
+
+        const parts = location.split(",");
+
+        workCity.value = parts[0].trim();
+
+        if (parts.length > 1) {
+            workState.value = parts[1].trim();
+        }
+    }
+
+    function fillCategory(value) {
+
+        if (!value) return;
+
+        const match = Array.from(category.options).find(option =>
+            option.value.toLowerCase() === value.toLowerCase()
+        );
+
+        if (match) {
+            category.value = match.value;
+        }
+    }
+
+    function selectJob(job) {
+
+        if (!job) return;
+
+        jobReference.value = job.id || "";
+
+        fillLocation(job.location);
+
+        fillCategory(job.category);
+
+        workZip.value = job.zip || "";
+    }
+
+    fetch("jobs.json", { cache: "no-store" })
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error("Unable to load available positions.");
+            }
+
+            return response.json();
+        })
+        .then(data => {
+
+            if (!Array.isArray(data)) {
+                throw new Error("Invalid job listing format.");
+            }
+
+            availableJobs = data.filter(job =>
+                job.active === true &&
+                (!job.posted || job.posted <= today()) &&
+                (!job.closing || job.closing >= today())
+            );
+
+            availableJobs.forEach(job => {
+
+                const option = document.createElement("option");
+
+                option.value = job.title;
+
+                option.dataset.jobId = job.id;
+
+                option.textContent =
+                    job.title + " - " + job.location;
+
+                position.appendChild(option);
+            });
+
+            const requestedId = params.get("job_id");
+            const requestedPosition = params.get("position");
+            const requestedLocation = params.get("location");
+
+            let selectedJob = null;
+
+            if (requestedId) {
+
+                selectedJob = availableJobs.find(job =>
+                    job.id === requestedId
+                );
+
+            } else if (requestedPosition) {
+
+                selectedJob = availableJobs.find(job =>
+                    job.title.toLowerCase() === requestedPosition.toLowerCase() &&
+                    (!requestedLocation ||
+                    job.location.toLowerCase() === requestedLocation.toLowerCase())
+                );
+            }
+
+            if (selectedJob) {
+
+                const selectedOption = Array.from(position.options).find(option =>
+                    option.dataset.jobId === selectedJob.id
+                );
+
+                if (selectedOption) {
+                    position.selectedIndex = selectedOption.index;
+                }
+
+                selectJob(selectedJob);
+
+            } else {
+
+                position.selectedIndex = 0;
+                jobReference.value = "";
+
+                fillLocation(requestedLocation);
+                fillCategory(params.get("category"));
+
+                const requestedZip = params.get("zip");
+
+                if (requestedZip && /^[0-9]{5}$/.test(requestedZip)) {
+                    workZip.value = requestedZip;
+                }
+            }
+
+        })
+        .catch(error => {
+
+            console.error("Application job selection error:", error);
+
+            position.selectedIndex = 0;
+            jobReference.value = "";
+
+            fillLocation(params.get("location"));
+            fillCategory(params.get("category"));
+
+            const requestedZip = params.get("zip");
+
+            if (requestedZip && /^[0-9]{5}$/.test(requestedZip)) {
+                workZip.value = requestedZip;
+            }
+
+            document.getElementById("application-status").textContent =
+                "Current positions could not be loaded. You may still prepare a general application.";
+        });
+
+    position.addEventListener("change", function () {
+
+        const selectedOption = position.options[position.selectedIndex];
+
+        const selectedId = selectedOption.dataset.jobId;
+
+        const selectedJob = availableJobs.find(job =>
+            job.id === selectedId
+        );
+
+        if (selectedJob) {
+
+            selectJob(selectedJob);
+
+        } else {
+
+            jobReference.value = "";
+            workCity.value = "";
+            workState.value = "";
+            workZip.value = "";
+            category.value = "";
+        }
+
+    });
+
+});
+</script>
+
+</body>
+</html>
