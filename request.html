@@ -1,0 +1,636 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Talent | BC Tech Staffing</title>
+    <meta name="description" content="Request customized staffing solutions, temporary staffing, temp-to-hire and direct hire recruitment services from BC Tech Staffing nationwide.">
+    <meta name="theme-color" content="#123653">
+    <link rel="icon" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="routing.js" defer></script>
+
+    <style>
+        .request-section {
+            margin-bottom:30px;
+            padding-bottom:25px;
+            border-bottom:1px solid #dce4e9;
+        }
+        .request-section h3 {
+            color:#123653;
+            margin-bottom:8px;
+        }
+        .request-grid {
+            display:grid;
+            grid-template-columns:repeat(2,minmax(0,1fr));
+            gap:18px;
+        }
+        .request-full {
+            grid-column:1 / -1;
+        }
+        .request-checks {
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:10px;
+        }
+        .request-checks label {
+            display:flex;
+            align-items:center;
+            gap:10px;
+            font-weight:normal;
+            padding:12px;
+            background:#f2f5f7;
+            border:1px solid #dce4e9;
+            border-radius:5px;
+        }
+        .request-checks input {
+            width:auto;
+            margin:0;
+        }
+        .request-note {
+            background:#eef4f8;
+            border-left:4px solid #176c9c;
+            padding:18px;
+            border-radius:4px;
+            margin:18px 0;
+        }
+        .request-consent {
+            display:flex;
+            align-items:flex-start;
+            gap:10px;
+            font-weight:normal;
+        }
+        .request-consent input {
+            width:auto;
+            flex-shrink:0;
+            margin-top:5px;
+        }
+        .required {
+            color:#a12626;
+        }
+        @media(max-width:600px) {
+            .request-grid {
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" style="--photo:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85');">
+    <div>
+        <span class="eyebrow">Employer Staffing Solutions</span>
+        <h1>Let's Build Your Workforce.</h1>
+        <p>Your business deserves the right people, the right resources and a staffing partner committed to your success.</p>
+        <p>Tell us about your workforce needs. Our team will work with you to develop staffing solutions aligned with your business objectives.</p>
+        <a class="btn" href="#staffing-request">Request Talent</a>
+        <a class="btn btn-outline" href="tel:+17138874923">Speak With National Sales</a>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="section">
+    <div class="grid" style="align-items:center;">
+        <div>
+            <span class="eyebrow" style="color:#176c9c;">Your Nationwide Staffing Partner</span>
+            <h2>Workforce Solutions Built Around Your Business.</h2>
+            <p>Every organization has unique staffing requirements. At BC Tech Staffing, we take the time to understand your operations, workforce challenges and long-term objectives.</p>
+            <p>Whether you need temporary employees, skilled tradespeople, high-volume production personnel or experienced professionals, our recruitment team works to identify talent aligned with your requirements.</p>
+            <p>Complete the staffing request below to begin a conversation with our client relations team.</p>
+            <a class="btn btn-outline" href="services.html">Explore Our Staffing Services</a>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Business professionals collaborating on workforce solutions" loading="lazy" style="width:100%;height:380px;object-fit:cover;border-radius:8px;">
+        </div>
+    </div>
+</section>
+
+<!-- STAFFING SOLUTIONS -->
+
+<section style="background:#123653;color:white;padding:55px 6%;">
+    <div style="max-width:1200px;margin:auto;">
+        <div style="text-align:center;">
+            <span class="eyebrow">Flexible Workforce Partnerships</span>
+            <h2 style="color:white;">One Partner. Multiple Staffing Solutions.</h2>
+        </div>
+
+        <div class="grid">
+            <article style="color:#233747;">
+                <h3>Temporary Staffing</h3>
+                <p>Flexible workforce support for seasonal demand, production increases, employee absences and short-term assignments.</p>
+                <a href="temporary-staffing.html">Learn More</a>
+            </article>
+
+            <article style="color:#233747;">
+                <h3>Temp-to-Hire</h3>
+                <p>Evaluate employee performance and workplace compatibility before making permanent hiring decisions.</p>
+                <a href="temp-to-hire.html">Learn More</a>
+            </article>
+
+            <article style="color:#233747;">
+                <h3>Direct Hire &amp; Professional Search</h3>
+                <p>Targeted recruitment and proactive headhunting for permanent, specialized and leadership positions.</p>
+                <a href="direct-hire.html">Learn More</a>
+            </article>
+
+            <article style="color:#233747;">
+                <h3>High-Volume &amp; Project Staffing</h3>
+                <p>Coordinated recruitment solutions for workforce expansion, large-scale projects and operational demands.</p>
+                <a href="#staffing-request">Discuss Your Project</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- STAFFING REQUEST FORM -->
+
+<section class="section" id="staffing-request" style="background:#f2f5f7;">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Start Your Workforce Partnership</span>
+        <h2>Employer Staffing Request</h2>
+        <p>Tell us about your organization and staffing requirements.</p>
+        <p>Fields marked with an asterisk (*) are required.</p>
+    </div>
+
+    <form data-bc-form data-inquiry="Employer Inquiry" id="staffing-form">
+
+        <input type="hidden" name="inquiry" id="request-inquiry" value="Employer Inquiry">
+
+        <!-- COMPANY INFORMATION -->
+
+        <div class="request-section">
+            <h3>01. Company Information</h3>
+            <p>Provide some basic information about your organization.</p>
+
+            <div class="request-grid">
+
+                <div>
+                    <label for="company-name">Company Name <span class="required">*</span></label>
+                    <input type="text" id="company-name" name="company_name" autocomplete="organization" required>
+                </div>
+
+                <div>
+                    <label for="website">Company Website</label>
+                    <input type="text" id="website" name="company_website" placeholder="www.yourcompany.com">
+                </div>
+
+                <div class="request-full">
+                    <label for="industry">Industry <span class="required">*</span></label>
+                    <select id="industry" name="industry" required>
+                        <option value="">Select Your Industry</option>
+                        <option>Oil, Gas &amp; Energy</option>
+                        <option>Technology &amp; Data Centers</option>
+                        <option>Manufacturing</option>
+                        <option>Skilled Trades</option>
+                        <option>Construction &amp; Infrastructure</option>
+                        <option>Marine &amp; Shipyards</option>
+                        <option>Warehouse &amp; Logistics</option>
+                        <option>Food Processing &amp; Agriculture</option>
+                        <option>Automotive</option>
+                        <option>Engineering &amp; Technical Services</option>
+                        <option>Corporate &amp; Professional Services</option>
+                        <option>Hospitality &amp; Events</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="request-section">
+            <h3>02. Business Contact Information</h3>
+
+            <div class="request-grid">
+
+                <div>
+                    <label for="contact-name">Contact Name <span class="required">*</span></label>
+                    <input type="text" id="contact-name" name="contact_name" autocomplete="name" required>
+                </div>
+
+                <div>
+                    <label for="contact-title">Job Title</label>
+                    <input type="text" id="contact-title" name="contact_title" autocomplete="organization-title">
+                </div>
+
+                <div>
+                    <label for="business-phone">Business Phone <span class="required">*</span></label>
+                    <input type="tel" id="business-phone" name="business_phone" autocomplete="tel" required>
+                </div>
+
+                <div>
+                    <label for="business-email">Business Email <span class="required">*</span></label>
+                    <input type="email" id="business-email" name="business_email" autocomplete="email" required>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- WORKSITE LOCATION -->
+
+        <div class="request-section">
+            <h3>03. Worksite Location</h3>
+            <p>Where will the requested employees be working?</p>
+
+            <div class="request-grid">
+
+                <div>
+                    <label for="work-city">Worksite City <span class="required">*</span></label>
+                    <input type="text" id="work-city" name="location" required>
+                </div>
+
+                <div>
+                    <label for="work-state">Worksite State <span class="required">*</span></label>
+                    <input type="text" id="work-state" name="state" required>
+                </div>
+
+                <div>
+                    <label for="work-zip">Worksite ZIP Code <span class="required">*</span></label>
+                    <input type="text" id="work-zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="Enter a five-digit ZIP code" required>
+                </div>
+
+                <div>
+                    <label for="multiple-locations">Multiple Worksites?</label>
+                    <select id="multiple-locations" name="multiple_worksites">
+                        <option value="No">No</option>
+                        <option value="Yes">Yes</option>
+                        <option value="To Be Discussed">To Be Discussed</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="request-note">
+                <strong>Local Expertise. Nationwide Reach.</strong>
+                <p style="margin-bottom:0;">Your worksite ZIP code helps direct your request to the appropriate client relations team. If you have multiple locations, enter your primary worksite and include additional locations below.</p>
+            </div>
+        </div>
+
+        <!-- STAFFING SERVICES -->
+
+        <div class="request-section">
+            <h3>04. Staffing Services Needed</h3>
+            <p>Select at least one service. You may select multiple options. <span class="required">*</span></p>
+
+            <div class="request-checks" id="service-options">
+
+                <label>
+                    <input type="checkbox" name="service" value="Temporary Staffing">
+                    Temporary Staffing
+                </label>
+
+                <label>
+                    <input type="checkbox" name="service" value="Temp-to-Hire">
+                    Temp-to-Hire
+                </label>
+
+                <label>
+                    <input type="checkbox" name="service" value="Direct Hire">
+                    Direct Hire &amp; Professional Search
+                </label>
+
+                <label>
+                    <input type="checkbox" name="service" value="High-Volume Staffing">
+                    High-Volume Staffing
+                </label>
+
+                <label>
+                    <input type="checkbox" name="service" value="Project-Based Staffing">
+                    Project-Based Staffing
+                </label>
+
+                <label>
+                    <input type="checkbox" name="service" value="Interested in Learning More">
+                    Interested in Learning More
+                </label>
+
+            </div>
+        </div>
+
+        <!-- WORKFORCE REQUIREMENTS -->
+
+        <div class="request-section">
+            <h3>05. Workforce Requirements</h3>
+            <p>Tell us about the positions and employees your organization needs.</p>
+
+            <div class="request-grid">
+
+                <div class="request-full">
+                    <label for="positions">Position Title(s)</label>
+                    <textarea id="positions" name="positions_requested" rows="3" placeholder="Welders, production workers, forklift operators, procurement managers, etc."></textarea>
+                </div>
+
+                <div>
+                    <label for="openings">Estimated Number of Employees</label>
+                    <input type="number" id="openings" name="number_of_openings" min="1" placeholder="Number of openings">
+                </div>
+
+                <div>
+                    <label for="pay-range">Employee Pay or Salary Range</label>
+                    <input type="text" id="pay-range" name="pay_range" placeholder="Hourly or annual compensation">
+                </div>
+
+                <div>
+                    <label for="schedule">Work Schedule</label>
+                    <input type="text" id="schedule" name="work_schedule" placeholder="Days, shifts and hours">
+                </div>
+
+                <div>
+                    <label for="start-date">Desired Start Date</label>
+                    <input type="date" id="start-date" name="desired_start_date">
+                </div>
+
+                <div>
+                    <label for="urgency">Hiring Timeline</label>
+                    <select id="urgency" name="hiring_timeline">
+                        <option value="">Select an Option</option>
+                        <option>Immediate Need</option>
+                        <option>Within One Week</option>
+                        <option>Within Two Weeks</option>
+                        <option>Within 30 Days</option>
+                        <option>Future Project</option>
+                        <option>Ongoing Staffing Needs</option>
+                        <option>Exploring Staffing Partnerships</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="duration">Estimated Assignment Duration</label>
+                    <select id="duration" name="assignment_duration">
+                        <option value="">Select an Option</option>
+                        <option>Short-Term</option>
+                        <option>Long-Term</option>
+                        <option>Seasonal</option>
+                        <option>Project-Based</option>
+                        <option>Permanent Employment</option>
+                        <option>To Be Discussed</option>
+                    </select>
+                </div>
+
+                <div class="request-full">
+                    <label for="qualifications">Required Experience &amp; Qualifications</label>
+                    <textarea id="qualifications" name="required_qualifications" rows="4" maxlength="1500" placeholder="Required experience, technical skills, certifications, licenses and other job-related qualifications."></textarea>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SCREENING REQUIREMENTS -->
+
+        <div class="request-section">
+            <h3>06. Screening &amp; Onboarding Requirements</h3>
+            <p>Select any applicable requirements you would like to discuss with our team.</p>
+
+            <div class="request-checks">
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Drug Screening">
+                    Drug Screening
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Background Screening">
+                    Background Screening
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Experience Verification">
+                    Experience Verification
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Licenses and Certifications">
+                    Licenses &amp; Certifications
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Skills Evaluations">
+                    Skills Evaluations
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Site-Specific Safety Requirements">
+                    Site-Specific Safety Requirements
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="Confidential Recruitment">
+                    Confidential Recruitment
+                </label>
+
+                <label>
+                    <input type="checkbox" name="screening_requirements" value="To Be Discussed">
+                    To Be Discussed
+                </label>
+
+            </div>
+
+            <p style="font-size:13px;color:#637687;">Screening and onboarding arrangements are subject to applicable law, position requirements and agreed staffing arrangements.</p>
+        </div>
+
+        <!-- ADDITIONAL INFORMATION -->
+
+        <div class="request-section">
+            <h3>07. Additional Information</h3>
+
+            <label for="additional-details">Tell Us More About Your Staffing Needs</label>
+            <textarea id="additional-details" name="additional_information" rows="6" maxlength="2000" placeholder="Additional worksite locations, upcoming projects, workforce challenges, hiring objectives or other relevant information."></textarea>
+
+            <label for="preferred-contact">Preferred Contact Method</label>
+            <select id="preferred-contact" name="preferred_contact">
+                <option value="Either">Phone or Email</option>
+                <option value="Phone">Phone</option>
+                <option value="Email">Email</option>
+            </select>
+
+            <label for="contact-time">Preferred Contact Time</label>
+            <input type="text" id="contact-time" name="preferred_contact_time" placeholder="Optional">
+        </div>
+
+        <!-- ACKNOWLEDGMENT -->
+
+        <div class="request-section">
+            <h3>08. Submit Your Staffing Request</h3>
+
+            <label class="request-consent">
+                <input type="checkbox" name="contact_consent" value="Agreed" required>
+                <span>I authorize BC Tech Staffing to contact me regarding this staffing inquiry and related workforce solutions. <span class="required">*</span></span>
+            </label>
+
+            <label class="request-consent">
+                <input type="checkbox" name="privacy_acknowledgment" value="Agreed" required>
+                <span>I acknowledge the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. <span class="required">*</span></span>
+            </label>
+
+            <p style="font-size:13px;color:#637687;">Submitting a staffing inquiry does not create a staffing agreement or financial obligation.</p>
+        </div>
+
+        <div class="request-note">
+            <strong>What Happens Next?</strong>
+            <p>Your request will be prepared in your email application and addressed to the appropriate sales department. You may attach job descriptions or supporting documents before sending.</p>
+            <p style="margin-bottom:0;">Your inquiry is not delivered until you send the prepared email.</p>
+        </div>
+
+        <button type="submit" class="btn" style="width:100%;font-size:17px;padding:16px;">
+            Prepare Staffing Request
+        </button>
+
+        <p class="status" id="request-status" role="status" aria-live="polite"></p>
+
+    </form>
+</section>
+
+<!-- NEXT STEPS -->
+
+<section class="section">
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Our Partnership Process</span>
+        <h2>What Happens After Your Request?</h2>
+    </div>
+
+    <div class="grid">
+
+        <article>
+            <span style="font-size:32px;color:#176c9c;font-weight:bold;">01</span>
+            <h3>Initial Consultation</h3>
+            <p>Our client relations team connects with your organization to discuss your workforce needs and business objectives.</p>
+        </article>
+
+        <article>
+            <span style="font-size:32px;color:#176c9c;font-weight:bold;">02</span>
+            <h3>Customized Staffing Plan</h3>
+            <p>We discuss recruitment strategies, position requirements, screening arrangements and appropriate staffing solutions.</p>
+        </article>
+
+        <article>
+            <span style="font-size:32px;color:#176c9c;font-weight:bold;">03</span>
+            <h3>Establish Our Partnership</h3>
+            <p>Review staffing arrangements, service expectations and applicable agreements before beginning recruitment activities.</p>
+        </article>
+
+        <article>
+            <span style="font-size:32px;color:#176c9c;font-weight:bold;">04</span>
+            <h3>Recruitment &amp; Workforce Support</h3>
+            <p>Our team begins sourcing and evaluating candidates while maintaining communication throughout the staffing process.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- SALES CONTACT -->
+
+<section class="section" style="background:#f2f5f7;">
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Connect With Our Team</span>
+        <h2>Prefer to Speak With Us Directly?</h2>
+        <p>Our client relations team is available to discuss your staffing requirements and workforce objectives.</p>
+    </div>
+
+    <div class="grid">
+
+        <article>
+            <h3>Brownsville Sales</h3>
+            <p>Serving Brownsville and surrounding communities within our local service territory.</p>
+            <p style="font-size:27px;font-weight:bold;">
+                <a href="tel:+19565909085">956-590-9085</a>
+            </p>
+            <a class="btn" href="tel:+19565909085">Call Brownsville Sales</a>
+        </article>
+
+        <article>
+            <h3>National Sales &amp; Client Relations</h3>
+            <p>Supporting employer partnerships, workforce solutions and recruitment initiatives across Texas and nationwide.</p>
+            <p style="font-size:27px;font-weight:bold;">
+                <a href="tel:+17138874923">713-887-4923</a>
+            </p>
+            <a class="btn" href="tel:+17138874923">Call National Sales</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="cta">
+    <span class="eyebrow">Your Business. Your Goals. Our Expertise.</span>
+    <h2>More Than Staffing. A Workforce Partnership.</h2>
+    <p>Discover how BC Tech Staffing can support your organization with customized recruitment and workforce solutions.</p>
+    <a class="btn btn-white" href="#staffing-request">Request Talent</a>
+    <a class="btn btn-outline" href="industries.html">Explore Our Industries</a>
+    <a class="btn btn-outline" href="locations.html">Explore Our Coverage</a>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<!-- SERVICE SELECTION AND VALIDATION -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("staffing-form");
+    const inquiry = document.getElementById("request-inquiry");
+    const services = Array.from(form.querySelectorAll('input[name="service"]'));
+    const params = new URLSearchParams(window.location.search);
+    const requestedService = params.get("service");
+
+    if (requestedService) {
+        const normalized = requestedService.toLowerCase().trim();
+
+        services.forEach(service => {
+            const value = service.value.toLowerCase();
+
+            if (
+                value === normalized ||
+                (value === "direct hire" && normalized.includes("direct hire")) ||
+                (value === "temporary staffing" && normalized === "temporary")
+            ) {
+                service.checked = true;
+            }
+        });
+    }
+
+    function updateServices() {
+
+        const selected = services.filter(service => service.checked);
+
+        services[0].setCustomValidity(
+            selected.length === 0
+                ? "Please select at least one staffing service."
+                : ""
+        );
+
+        inquiry.value =
+            selected.length === 1 && selected[0].value === "Direct Hire"
+                ? "Direct Hire Inquiry"
+                : "Employer Inquiry";
+
+        form.dataset.inquiry = inquiry.value;
+    }
+
+    services.forEach(service => {
+        service.addEventListener("change", updateServices);
+    });
+
+    form.addEventListener("submit", updateServices, true);
+
+    updateServices();
+
+});
+</script>
+
+</body>
+</html>
