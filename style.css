@@ -1,0 +1,565 @@
+
+/* BC TECH STAFFING
+   Corporate Website Stylesheet
+   ============================ */
+
+:root {
+    --navy: #123653;
+    --dark-navy: #0c263c;
+    --blue: #176c9c;
+    --light-blue: #a8d2ed;
+    --light-gray: #f2f5f7;
+    --white: #ffffff;
+    --text: #233747;
+    --border: #dce4e9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--white);
+}
+
+a {
+    color: var(--blue);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* TOP CONTACT BAR */
+
+.top {
+    background: var(--dark-navy);
+    color: white;
+    text-align: center;
+    padding: 8px 4%;
+    font-size: 14px;
+}
+
+.top a {
+    color: white;
+    text-decoration: none;
+}
+
+.top a:hover {
+    text-decoration: underline;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 4%;
+    gap: 20px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+header img {
+    width: 150px;
+    max-height: 75px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a,
+nav summary {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+nav a:hover,
+nav summary:hover {
+    color: var(--blue);
+}
+
+nav details {
+    position: relative;
+    margin: 0;
+}
+
+nav details a {
+    display: block;
+    padding: 10px 16px;
+    background: white;
+}
+
+nav details[open] {
+    z-index: 10;
+}
+
+nav details a:hover {
+    background: var(--light-gray);
+}
+
+#menu {
+    display: none;
+}
+
+/* HERO SECTIONS */
+
+.hero {
+    background:
+        linear-gradient(
+            90deg,
+            #0c263cf5,
+            #123653a8
+        ),
+        var(--photo, none) center/cover;
+    color: white;
+    padding: 90px 6%;
+}
+
+.hero > div {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.1;
+    margin: 12px 0 20px;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-size: 21px;
+    max-width: 680px;
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--light-blue);
+    text-transform: uppercase;
+}
+
+/* CONTENT SECTIONS */
+
+.section {
+    padding: 52px 6%;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.section:nth-child(odd) {
+    background: var(--light-gray);
+}
+
+h2,
+h3,
+h4 {
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* GRID AND CONTENT CARDS */
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin: 24px 0;
+}
+
+article {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+
+article:hover {
+    box-shadow: 0 5px 18px
+        rgba(18, 54, 83, 0.08);
+}
+
+article h3 {
+    margin: 0 0 10px;
+}
+
+.imagecard {
+    padding: 0;
+}
+
+.imagecard img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background: var(--border);
+}
+
+.imagecard h3 {
+    padding: 18px;
+    margin: 0;
+}
+
+.imagecard p {
+    padding: 0 18px 18px;
+}
+
+/* BUTTONS */
+
+.btn,
+button {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: 12px 20px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px 8px 5px 0;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.btn:hover,
+button:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--navy);
+    border: 1px solid var(--navy);
+}
+
+.hero .btn-outline,
+.cta .btn-outline {
+    color: white;
+    border-color: white;
+}
+
+.btn-white {
+    background: white;
+    color: var(--navy);
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 45px 6%;
+}
+
+.cta h2,
+.cta h3 {
+    color: white;
+}
+
+.cta p {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+/* FORMS */
+
+form {
+    max-width: 780px;
+    margin: auto;
+    background: white;
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 8px;
+}
+
+form h2,
+form h3 {
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #9baebc;
+    border-radius: 4px;
+    background: white;
+    color: var(--text);
+    margin-top: 5px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 8px;
+    accent-color: var(--blue);
+}
+
+.check input {
+    display: inline;
+    width: auto;
+}
+
+form button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.note,
+.status {
+    font-size: 14px;
+}
+
+.note {
+    background: var(--light-gray);
+    padding: 15px;
+    border-radius: 4px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 28px 0;
+}
+
+/* JOB BOARD FILTERS */
+
+.filters {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+}
+
+.filters input,
+.filters select {
+    margin-top: 0;
+}
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+details {
+    margin: 8px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.section details {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 15px 18px;
+    border-radius: 5px;
+}
+
+.section details p {
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark-navy);
+    color: #d1e2ef;
+    padding: 40px 6%;
+}
+
+footer h2,
+footer h3,
+footer h4 {
+    color: white;
+}
+
+footer a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 7px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer img {
+    max-width: 150px;
+    height: auto;
+}
+
+footer hr {
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #e6a43a;
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    header img {
+        width: 135px;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav > a,
+    nav summary {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    nav details a {
+        padding-left: 20px;
+    }
+
+    .hero {
+        padding: 65px 5%;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 32px 5%;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .top {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero .btn,
+    .cta .btn {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 30px 5%;
+    }
+}
