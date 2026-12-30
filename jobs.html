@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Job Openings | BC Tech Staffing</title>
+    <meta name="description" content="Search current employment opportunities with BC Tech Staffing. Explore skilled trades, manufacturing, professional, warehouse, hospitality and other career opportunities nationwide.">
+    <meta name="theme-color" content="#123653">
+    <link rel="icon" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <style>
+        .job-search {
+            background:#fff;
+            border:1px solid #dce4e9;
+            border-radius:8px;
+            padding:25px;
+            margin:25px 0;
+        }
+
+        .job-filters {
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:15px;
+        }
+
+        .job-filters label {
+            font-weight:bold;
+            color:#123653;
+        }
+
+        .job-filters input,
+        .job-filters select {
+            width:100%;
+            margin-top:8px;
+            padding:12px;
+            border:1px solid #ccd6dd;
+            border-radius:5px;
+            background:white;
+            box-sizing:border-box;
+        }
+
+        .job-toolbar {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            gap:12px;
+            margin:25px 0;
+        }
+
+        .job-card {
+            background:white;
+            border:1px solid #dce4e9;
+            border-left:5px solid #176c9c;
+            border-radius:8px;
+            padding:25px;
+            margin-bottom:18px;
+            box-shadow:0 3px 12px rgba(18,54,83,.05);
+        }
+
+        .job-card h2 {
+            font-size:25px;
+            color:#123653;
+            margin:10px 0;
+        }
+
+        .job-card h3 {
+            color:#123653;
+            margin-top:20px;
+        }
+
+        .job-card ul {
+            padding-left:22px;
+        }
+
+        .job-reference {
+            font-size:12px;
+            color:#637687;
+            letter-spacing:1px;
+        }
+
+        .job-pay {
+            color:#176c9c;
+            font-size:21px;
+            font-weight:bold;
+            margin:12px 0;
+        }
+
+        .job-tags {
+            display:flex;
+            flex-wrap:wrap;
+            gap:8px;
+            margin:15px 0;
+        }
+
+        .job-tag {
+            display:inline-block;
+            padding:6px 12px;
+            background:#eef4f8;
+            color:#123653;
+            font-size:13px;
+            border-radius:4px;
+        }
+
+        .job-actions {
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:20px;
+        }
+
+        .job-details {
+            margin-top:20px;
+            padding-top:15px;
+            border-top:1px solid #dce4e9;
+        }
+
+        .job-details summary {
+            cursor:pointer;
+            color:#176c9c;
+            font-weight:bold;
+        }
+
+        .empty-jobs {
+            text-align:center;
+            padding:45px 20px;
+            background:white;
+            border:1px solid #dce4e9;
+            border-radius:8px;
+        }
+
+        @media(max-width:600px) {
+            .job-card {
+                padding:18px;
+            }
+
+            .job-card h2 {
+                font-size:22px;
+            }
+
+            .job-filters {
+                grid-template-columns:1fr;
+            }
+
+            .job-actions a {
+                text-align:center;
+                width:100%;
+                box-sizing:border-box;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" style="--photo:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=85');">
+    <div>
+        <span class="eyebrow">Current Career Opportunities</span>
+        <h1>Find Your Next Opportunity.</h1>
+        <p>Explore available positions across multiple industries, locations and employment types with BC Tech Staffing.</p>
+        <a class="btn" href="#job-board">Search Available Jobs</a>
+        <a class="btn btn-outline" href="apply.html">Submit a General Application</a>
+    </div>
+</section>
+
+<!-- JOB BOARD -->
+
+<section class="section" id="job-board" style="background:#f2f5f7;">
+
+    <div>
+        <span class="eyebrow" style="color:#176c9c;">Search Current Openings</span>
+        <h2>Discover Opportunities That Fit Your Future.</h2>
+        <p>Search by position, location, career category or employment type to find opportunities that align with your qualifications and career goals.</p>
+    </div>
+
+    <!-- SEARCH FILTERS -->
+
+    <div class="job-search">
+
+        <div class="job-filters">
+
+            <div>
+                <label for="keyword">Search by Keyword</label>
+                <input type="search" id="keyword" placeholder="Job title, skill or keyword">
+            </div>
+
+            <div>
+                <label for="location">Work Location</label>
+                <select id="location" name="location">
+                    <option value="">All Locations</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="category">Career Category</label>
+                <select id="category" name="category">
+                    <option value="">All Categories</option>
+                    <option value="General Labor &amp; Production">General Labor &amp; Production</option>
+                    <option value="Skilled Trades">Skilled Trades</option>
+                    <option value="Warehouse &amp; Logistics">Warehouse &amp; Logistics</option>
+                    <option value="Food Processing &amp; Agriculture">Food Processing &amp; Agriculture</option>
+                    <option value="Administrative &amp; Office">Administrative &amp; Office</option>
+                    <option value="Engineering &amp; Technical">Engineering &amp; Technical</option>
+                    <option value="Professional &amp; Executive">Professional &amp; Executive</option>
+                    <option value="Hospitality &amp; Events">Hospitality &amp; Events</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="employment">Employment Type</label>
+                <select id="employment">
+                    <option value="">All Employment Types</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div style="margin-top:18px;">
+            <button class="btn btn-outline" type="button" id="clear-filters">Clear All Filters</button>
+        </div>
+
+    </div>
+
+    <!-- RESULTS TOOLBAR -->
+
+    <div class="job-toolbar">
+
+        <strong id="job-count" role="status" aria-live="polite">Loading available positions...</strong>
+
+        <div>
+            <label for="sort-jobs" style="display:inline-block;">Sort by:</label>
+            <select id="sort-jobs" style="width:auto;display:inline-block;">
+                <option value="newest">Newest Listings</option>
+                <option value="title">Job Title A-Z</option>
+                <option value="location">Location A-Z</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- JOB LISTINGS -->
+
+    <div id="job-list" aria-busy="true">
+        <div class="empty-jobs">
+            <h3>Loading Career Opportunities...</h3>
+            <p>Please wait while we retrieve current job openings.</p>
+        </div>
+    </div>
+
+    <noscript>
+        <p>JavaScript is required to display our job listings. You can still submit a general application using the Apply Now page.</p>
+        <a class="btn" href="apply.html">Apply Now</a>
+    </noscript>
+
+</section>
+
+<!-- GENERAL APPLICATION -->
+
+<section class="section">
+    <div class="grid" style="align-items:center;">
+
+        <div>
+            <span class="eyebrow" style="color:#176c9c;">Your Next Opportunity</span>
+            <h2>Don't See the Right Position?</h2>
+            <p>Our recruitment needs change as new opportunities become available throughout Texas and nationwide.</p>
+            <p>If you don't see a position that matches your experience, qualifications or preferred location, submit a general application to connect with our recruitment team.</p>
+            <p>Tell us about your experience, skills, availability and career interests so we can consider you for suitable opportunities.</p>
+            <a class="btn" href="apply.html">Submit a General Application</a>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Professional recruitment and career opportunities" loading="lazy" style="width:100%;height:350px;object-fit:cover;border-radius:8px;">
+        </div>
+
+    </div>
+</section>
+
+<!-- RECRUITING CONTACT -->
+
+<section class="section" style="background:#f2f5f7;">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Recruitment Support</span>
+        <h2>Have Questions About a Position?</h2>
+        <p>Connect with our recruitment team based on your preferred work location.</p>
+    </div>
+
+    <div class="grid">
+
+        <article>
+            <h3>Brownsville &amp; Surrounding Areas</h3>
+            <p>Recruitment support for Brownsville and surrounding communities.</p>
+            <p style="font-size:25px;font-weight:bold;">
+                <a href="tel:+19565909085">956-590-9085</a>
+            </p>
+            <a class="btn" href="tel:+19565909085">Call Recruiting</a>
+        </article>
+
+        <article>
+            <h3>Regional &amp; Nationwide Recruiting</h3>
+            <p>Recruitment support for employment opportunities outside the Brownsville service territory.</p>
+            <p style="font-size:25px;font-weight:bold;">
+                <a href="tel:+12109908186">210-990-8186</a>
+            </p>
+            <a class="btn" href="tel:+12109908186">Call Recruiting</a>
+        </article>
+
+    </div>
+
+    <div style="text-align:center;margin-top:25px;">
+        <a class="btn btn-outline" href="contact.html?inquiry=Job%20Seeker%20Inquiry">Contact Recruiting Online</a>
+        <a class="btn btn-outline" href="contact.html?inquiry=Application%20Status">Check Application Status</a>
+    </div>
+
+</section>
+
+<!-- EMPLOYMENT NOTICE -->
+
+<section class="section">
+    <div style="max-width:900px;margin:auto;text-align:center;">
+        <h3>Equal Employment Opportunity</h3>
+        <p>BC Tech Staffing is committed to equal employment opportunity and fair recruitment practices. Employment opportunities are subject to availability, qualifications, employer selection and applicable employment requirements.</p>
+        <p>Compensation, schedules, benefits and employment arrangements vary by position. Submitting an application does not guarantee employment.</p>
+        <a href="eeo.html">Equal Employment Opportunity Statement</a>
+        &nbsp; | &nbsp;
+        <a href="privacy.html">Privacy Policy</a>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="cta">
+    <span class="eyebrow">Your Career Starts Here</span>
+    <h2>Take the First Step Toward Your Future.</h2>
+    <p>Discover new opportunities, connect with our recruitment team and take the next step in your career.</p>
+    <a class="btn btn-white" href="apply.html">Apply Now</a>
+    <a class="btn btn-outline" href="careers.html">Explore Career Resources</a>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<!-- INTERACTIVE JOB BOARD -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const keyword = document.getElementById("keyword");
+    const locationFilter = document.getElementById("location");
+    const categoryFilter = document.getElementById("category");
+    const employmentFilter = document.getElementById("employment");
+    const sortFilter = document.getElementById("sort-jobs");
+    const clearButton = document.getElementById("clear-filters");
+    const jobList = document.getElementById("job-list");
+    const jobCount = document.getElementById("job-count");
+
+    let allJobs = [];
+    let loaded = false;
+
+    function escapeHTML(value) {
+        return String(value ?? "").replace(/[&<>"']/g, function (character) {
+            return {
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#39;"
+            }[character];
+        });
+    }
+
+    function today() {
+        const parts = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/Chicago",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        }).formatToParts(new Date());
+
+        const get = type => parts.find(part => part.type === type).value;
+
+        return get("year") + "-" + get("month") + "-" + get("day");
+    }
+
+    function isActive(job) {
+        if (job.active !== true) return false;
+        if (job.posted && job.posted > today()) return false;
+        if (job.closing && job.closing < today()) return false;
+        return true;
+    }
+
+    function populateFilter(select, values) {
+        const existing = Array.from(select.options).map(option => option.value);
+
+        [...new Set(values.filter(Boolean))]
+            .sort((a, b) => a.localeCompare(b))
+            .forEach(value => {
+                if (!existing.includes(value)) {
+                    const option = document.createElement("option");
+                    option.value = value;
+                    option.textContent = value;
+                    select.appendChild(option);
+                }
+            });
+    }
+
+    function setFilterFromURL(select, value) {
+        if (!value) return;
+
+        const match = Array.from(select.options).find(option =>
+            option.value.toLowerCase() === value.toLowerCase()
+        );
+
+        if (match) select.value = match.value;
+    }
+
+    function listSection(title, items) {
+        if (!Array.isArray(items) || items.length === 0) return "";
+
+        return `
+            <h3>${escapeHTML(title)}</h3>
+            <ul>
+                ${items.map(item => `<li>${escapeHTML(item)}</li>`).join("")}
+            </ul>
+        `;
+    }
+
+    function createJobCard(job) {
+
+        const applyParams = new URLSearchParams({
+            position: job.title,
+            location: job.location,
+            category: job.category || "",
+            job_id: job.id || ""
+        });
+
+        if (job.zip) {
+            applyParams.set("zip", job.zip);
+        }
+
+        const applyURL = "apply.html?" + applyParams.toString();
+
+        const openings = Number.isInteger(job.openings) && job.openings > 0
+            ? `<span class="job-tag">${job.openings} ${job.openings === 1 ? "Opening" : "Openings"}</span>`
+            : "";
+
+        const posted = job.posted
+            ? `<p><strong>Posted:</strong> ${escapeHTML(job.posted)}</p>`
+            : "";
+
+        const closing = job.closing
+            ? `<p><strong>Application Deadline:</strong> ${escapeHTML(job.closing)}</p>`
+            : "";
+
+        return `
+            <article class="job-card">
+
+                <div class="job-reference">
+                    JOB REFERENCE: ${escapeHTML(job.id)}
+                </div>
+
+                <h2>${escapeHTML(job.title)}</h2>
+
+                <p><strong>Location:</strong> ${escapeHTML(job.location)}</p>
+
+                <div class="job-pay">
+                    ${escapeHTML(job.pay || "Contact recruiter for compensation")}
+                </div>
+
+                <div class="job-tags">
+                    <span class="job-tag">${escapeHTML(job.type || "To Be Discussed")}</span>
+                    <span class="job-tag">${escapeHTML(job.category || "Other")}</span>
+                    ${openings}
+                </div>
+
+                <p>${escapeHTML(job.description)}</p>
+
+                <p>
+                    <strong>Schedule:</strong>
+                    ${escapeHTML(job.schedule || "Contact recruiter for schedule")}
+                </p>
+
+                <details class="job-details">
+                    <summary>View Full Job Description</summary>
+
+                    ${listSection("Job Responsibilities", job.responsibilities)}
+
+                    ${listSection("Qualifications & Requirements", job.qualifications)}
+
+                    ${listSection("Benefits", job.benefits)}
+
+                    ${posted}
+
+                    ${closing}
+
+                    <p style="font-size:13px;color:#637687;">
+                        Position availability and employment details are subject to confirmation by our recruitment team.
+                    </p>
+                </details>
+
+                <div class="job-actions">
+                    <a class="btn" href="${escapeHTML(applyURL)}">Apply Now</a>
+                    <a class="btn btn-outline" href="contact.html?inquiry=Job%20Seeker%20Inquiry">Ask About This Position</a>
+                </div>
+
+            </article>
+        `;
+    }
+
+    function renderJobs() {
+
+        if (!loaded) return;
+
+        const search = keyword.value.trim().toLowerCase();
+        const selectedLocation = locationFilter.value;
+        const selectedCategory = categoryFilter.value;
+        const selectedEmployment = employmentFilter.value;
+
+        let filteredJobs = allJobs.filter(job => {
+
+            const searchableText = [
+                job.title,
+                job.location,
+                job.category,
+                job.type,
+                job.pay,
+                job.description,
+                job.schedule,
+                ...(job.responsibilities || []),
+                ...(job.qualifications || [])
+            ].join(" ").toLowerCase();
+
+            const matchesKeyword =
+                !search ||
+                search.split(/\s+/).every(word => searchableText.includes(word));
+
+            const matchesLocation =
+                !selectedLocation ||
+                job.location === selectedLocation;
+
+            const matchesCategory =
+                !selectedCategory ||
+                job.category === selectedCategory;
+
+            const matchesEmployment =
+                !selectedEmployment ||
+                job.type === selectedEmployment;
+
+            return matchesKeyword &&
+                matchesLocation &&
+                matchesCategory &&
+                matchesEmployment;
+        });
+
+        if (sortFilter.value === "title") {
+            filteredJobs.sort((a, b) =>
+                a.title.localeCompare(b.title)
+            );
+        } else if (sortFilter.value === "location") {
+            filteredJobs.sort((a, b) =>
+                a.location.localeCompare(b.location) ||
+                a.title.localeCompare(b.title)
+            );
+        } else {
+            filteredJobs.sort((a, b) =>
+                (b.posted || "").localeCompare(a.posted || "")
+            );
+        }
+
+        const count = filteredJobs.length;
+
+        jobCount.textContent =
+            count + (count === 1 ? " Job Listing Found" : " Job Listings Found");
+
+        jobList.setAttribute("aria-busy", "false");
+
+        if (count === 0) {
+
+            jobList.innerHTML = `
+                <div class="empty-jobs">
+                    <h2>No Matching Positions Found.</h2>
+                    <p>Try adjusting your search filters or submit a general application for consideration as new opportunities become available.</p>
+                    <button class="btn btn-outline" type="button" id="reset-empty">Clear Filters</button>
+                    <a class="btn" href="apply.html">Submit a General Application</a>
+                </div>
+            `;
+
+            document.getElementById("reset-empty")
+                .addEventListener("click", clearFilters);
+
+            return;
+        }
+
+        jobList.innerHTML = filteredJobs.map(createJobCard).join("");
+    }
+
+    function clearFilters() {
+        keyword.value = "";
+        locationFilter.value = "";
+        categoryFilter.value = "";
+        employmentFilter.value = "";
+        sortFilter.value = "newest";
+        renderJobs();
+    }
+
+    keyword.addEventListener("input", renderJobs);
+    locationFilter.addEventListener("change", renderJobs);
+    categoryFilter.addEventListener("change", renderJobs);
+    employmentFilter.addEventListener("change", renderJobs);
+    sortFilter.addEventListener("change", renderJobs);
+    clearButton.addEventListener("click", clearFilters);
+
+    fetch("jobs.json", { cache: "no-store" })
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error("Unable to retrieve job listings.");
+            }
+
+            return response.json();
+        })
+        .then(data => {
+
+            if (!Array.isArray(data)) {
+                throw new Error("Invalid job listing format.");
+            }
+
+            allJobs = data.filter(isActive);
+
+            populateFilter(
+                locationFilter,
+                allJobs.map(job => job.location)
+            );
+
+            populateFilter(
+                categoryFilter,
+                allJobs.map(job => job.category)
+            );
+
+            populateFilter(
+                employmentFilter,
+                allJobs.map(job => job.type)
+            );
+
+            const params = new URLSearchParams(window.location.search);
+
+            keyword.value = params.get("keyword") || "";
+
+            setFilterFromURL(
+                locationFilter,
+                params.get("location")
+            );
+
+            setFilterFromURL(
+                categoryFilter,
+                params.get("category")
+            );
+
+            setFilterFromURL(
+                employmentFilter,
+                params.get("type")
+            );
+
+            loaded = true;
+
+            renderJobs();
+        })
+        .catch(error => {
+
+            console.error("Job board error:", error);
+
+            jobCount.textContent = "Job listings temporarily unavailable.";
+
+            jobList.setAttribute("aria-busy", "false");
+
+            jobList.innerHTML = `
+                <div class="empty-jobs">
+                    <h2>We're Unable to Load Current Openings.</h2>
+                    <p>Please try again shortly or contact our recruitment team for information about available positions.</p>
+                    <a class="btn" href="apply.html">Submit a General Application</a>
+                    <a class="btn btn-outline" href="contact.html?inquiry=Job%20Seeker%20Inquiry">Contact Recruiting</a>
+                </div>
+            `;
+        });
+
+});
+</script>
+
+</body>
+</html>
