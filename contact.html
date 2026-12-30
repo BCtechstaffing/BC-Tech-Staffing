@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | BC Tech Staffing</title>
+    <meta name="description" content="Connect with BC Tech Staffing for employer staffing solutions, recruitment, career opportunities and existing client support across Texas and nationwide.">
+    <meta name="theme-color" content="#123653">
+    <link rel="icon" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="routing.js" defer></script>
+
+    <style>
+        .contact-grid {
+            display:grid;
+            grid-template-columns:repeat(2,minmax(0,1fr));
+            gap:18px;
+        }
+        .contact-full {
+            grid-column:1 / -1;
+        }
+        .contact-card {
+            padding:28px;
+            border-top:4px solid #176c9c;
+        }
+        .contact-card h3 {
+            color:#123653;
+        }
+        .contact-phone {
+            font-size:25px;
+            font-weight:bold;
+            margin:15px 0;
+        }
+        .contact-phone a {
+            color:#176c9c;
+            text-decoration:none;
+        }
+        .contact-note {
+            background:#eef4f8;
+            border-left:4px solid #176c9c;
+            padding:18px;
+            margin:20px 0;
+            border-radius:4px;
+        }
+        .contact-consent {
+            display:flex;
+            align-items:flex-start;
+            gap:10px;
+            font-weight:normal;
+        }
+        .contact-consent input {
+            width:auto;
+            flex-shrink:0;
+            margin-top:5px;
+        }
+        .required {
+            color:#a12626;
+        }
+        .contact-actions {
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:18px;
+        }
+        @media(max-width:600px) {
+            .contact-grid {
+                grid-template-columns:1fr;
+            }
+            .contact-actions a {
+                width:100%;
+                text-align:center;
+                box-sizing:border-box;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" style="--photo:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85');">
+    <div>
+        <span class="eyebrow">Connect With BC Tech Staffing</span>
+        <h1>Let's Connect.</h1>
+        <p>Strong partnerships begin with a conversation.</p>
+        <p>Whether you are looking for workforce solutions, your next career opportunity or support with an existing partnership, our team is here to help.</p>
+        <a class="btn" href="#contact-form">Contact Our Team</a>
+        <a class="btn btn-outline" href="#office-locations">Explore Our Locations</a>
+    </div>
+</section>
+
+<!-- DEPARTMENT DIRECTORY -->
+
+<section class="section">
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">How Can We Help?</span>
+        <h2>Connect With the Right Team.</h2>
+        <p>Find the appropriate department for your inquiry.</p>
+    </div>
+
+    <div class="grid">
+
+        <article class="contact-card">
+            <h3>Employers &amp; Business Partnerships</h3>
+            <p>Looking for qualified employees, temporary workforce support, direct hire recruitment or customized staffing solutions?</p>
+            <p>Our client relations team is available to discuss your organization's workforce needs.</p>
+            <div class="contact-actions">
+                <a class="btn" href="request.html">Request Talent</a>
+                <a class="btn btn-outline" href="services.html">Explore Services</a>
+            </div>
+        </article>
+
+        <article class="contact-card">
+            <h3>Job Seekers &amp; Recruitment</h3>
+            <p>Looking for employment opportunities, assistance with an application or information about available positions?</p>
+            <p>Connect with our recruitment team and discover your next career opportunity.</p>
+            <div class="contact-actions">
+                <a class="btn" href="jobs.html">Search Jobs</a>
+                <a class="btn btn-outline" href="contact.html?inquiry=Job%20Seeker%20Inquiry#contact-form">Contact Recruiting</a>
+            </div>
+        </article>
+
+        <article class="contact-card">
+            <h3>Existing Client Support</h3>
+            <p>Already partnering with BC Tech Staffing?</p>
+            <p>Connect with our account management team for workforce support, billing inquiries, timesheets and ongoing staffing coordination.</p>
+            <div class="contact-actions">
+                <a class="btn" href="contact.html?inquiry=Existing%20Client%20Support#contact-form">Client Support</a>
+                <a class="btn btn-outline" href="contact.html?inquiry=Billing%20%26%20Timesheets#contact-form">Billing &amp; Timesheets</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- OFFICE LOCATIONS -->
+
+<section class="section" id="office-locations" style="background:#f2f5f7;">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Our Physical Offices</span>
+        <h2>Texas Roots. Nationwide Reach.</h2>
+        <p>Connect with our Texas offices and nationwide client relations team.</p>
+    </div>
+
+    <div class="grid">
+
+        <article class="contact-card">
+
+            <span class="eyebrow" style="color:#176c9c;">Corporate Headquarters</span>
+
+            <h3>Brownsville, Texas</h3>
+
+            <p>
+                1805 Ruben M. Torres Blvd.<br>
+                Suite B-21<br>
+                Brownsville, TX 78521
+            </p>
+
+            <div class="contact-phone">
+                <a href="tel:+19565909085">956-590-9085</a>
+            </div>
+
+            <p><strong>Office Hours</strong><br>
+                Monday - Friday<br>
+                8:00 AM - 5:00 PM
+            </p>
+
+            <p><strong>Departments</strong><br>
+                Corporate Operations<br>
+                Local Sales &amp; Client Relations<br>
+                Recruitment &amp; Account Support
+            </p>
+
+            <div class="contact-actions">
+                <a class="btn" href="tel:+19565909085">Call Office</a>
+                <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=1805+Ruben+M+Torres+Blvd+Suite+B-21+Brownsville+TX+78521" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+
+        </article>
+
+        <article class="contact-card">
+
+            <span class="eyebrow" style="color:#176c9c;">Regional Office</span>
+
+            <h3>San Antonio, Texas</h3>
+
+            <p>
+                84 NE Loop 410<br>
+                San Antonio, TX 78216
+            </p>
+
+            <div class="contact-phone">
+                <a href="tel:+12109908186">210-990-8186</a>
+            </div>
+
+            <p><strong>Office Hours</strong><br>
+                Monday - Friday<br>
+                8:00 AM - 5:00 PM
+            </p>
+
+            <p><strong>Departments</strong><br>
+                Regional Recruitment<br>
+                National Account Management<br>
+                Existing Client Support
+            </p>
+
+            <div class="contact-actions">
+                <a class="btn" href="tel:+12109908186">Call Office</a>
+                <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=84+NE+Loop+410+San+Antonio+TX+78216" target="_blank" rel="noopener">Get Directions</a>
+            </div>
+
+        </article>
+
+    </div>
+
+    <p style="text-align:center;font-size:13px;color:#637687;margin-top:25px;">
+        Office hours may vary during holidays. Please contact the appropriate office before visiting.
+    </p>
+
+</section>
+
+<!-- NATIONAL OPERATIONS -->
+
+<section style="background:#123653;color:white;padding:55px 6%;">
+
+    <div style="max-width:1200px;margin:auto;">
+
+        <div class="grid" style="align-items:center;">
+
+            <div>
+                <span class="eyebrow">Beyond Texas. Across the Nation.</span>
+
+                <h2 style="color:white;">National Sales &amp; Client Relations</h2>
+
+                <p>Our national client relations team supports employer partnerships, workforce development and recruitment initiatives across Texas and throughout the United States.</p>
+
+                <p>From local staffing requirements to multi-location workforce projects, we work with organizations to develop staffing solutions aligned with their operational needs.</p>
+
+                <p style="font-size:30px;font-weight:bold;">
+                    <a href="tel:+17138874923" style="color:white;text-decoration:none;">713-887-4923</a>
+                </p>
+
+                <a class="btn btn-white" href="tel:+17138874923">Call National Sales</a>
+                <a class="btn btn-outline" href="request.html">Request Talent</a>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85" alt="Professional corporate office environment" loading="lazy" style="width:100%;height:360px;object-fit:cover;border-radius:8px;">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT FORM -->
+
+<section class="section" id="contact-form" style="background:#f2f5f7;">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Send Us an Inquiry</span>
+        <h2>We Look Forward to Hearing From You.</h2>
+        <p>Complete the form below to connect with the appropriate BC Tech Staffing department.</p>
+        <p>Fields marked with an asterisk (*) are required.</p>
+    </div>
+
+    <form data-bc-form data-inquiry="General Inquiry" id="general-contact-form">
+
+        <h3>Inquiry Information</h3>
+
+        <div class="contact-grid">
+
+            <div class="contact-full">
+
+                <label for="inquiry">How Can We Help? <span class="required">*</span></label>
+
+                <select id="inquiry" name="inquiry" required>
+                    <option value="">Select Inquiry Type</option>
+                    <option value="Employer Inquiry">Employer / Staffing Inquiry</option>
+                    <option value="Direct Hire Inquiry">Direct Hire &amp; Professional Search</option>
+                    <option value="Job Seeker Inquiry">Job Seeker / Recruitment Inquiry</option>
+                    <option value="Application Status">Application Status</option>
+                    <option value="Existing Client Support">Existing Client Support</option>
+                    <option value="Billing &amp; Timesheets">Billing &amp; Timesheets</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                </select>
+
+            </div>
+
+            <div>
+                <label for="full-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="full-name" name="full_name" autocomplete="name" required>
+            </div>
+
+            <div id="company-field">
+                <label for="company-name">Company Name <span id="company-required" class="required" hidden>*</span></label>
+                <input type="text" id="company-name" name="company_name" autocomplete="organization">
+            </div>
+
+            <div>
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+
+            <div class="contact-full">
+                <label for="position">Position or Job Reference (If Applicable)</label>
+                <input type="text" id="position" name="position" placeholder="Position title or job reference number">
+            </div>
+
+        </div>
+
+        <hr style="border:0;border-top:1px solid #dce4e9;margin:30px 0;">
+
+        <h3>Related Work Location</h3>
+
+        <p id="location-instructions">Enter the location associated with your inquiry so we can connect you with the appropriate department.</p>
+
+        <div class="contact-grid">
+
+            <div>
+                <label for="city">City <span class="required">*</span></label>
+                <input type="text" id="city" name="location" required>
+            </div>
+
+            <div>
+                <label for="state">State <span class="required">*</span></label>
+                <input type="text" id="state" name="state" required>
+            </div>
+
+            <div>
+                <label for="zip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="zip" name="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="Enter a five-digit ZIP code" required>
+            </div>
+
+            <div>
+                <label for="preferred-contact">Preferred Contact Method</label>
+                <select id="preferred-contact" name="preferred_contact">
+                    <option value="Either">Phone or Email</option>
+                    <option value="Phone">Phone</option>
+                    <option value="Email">Email</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="contact-note">
+            <strong>Connecting You With the Right Department</strong>
+            <p style="margin-bottom:0;">Your inquiry type and related ZIP code help determine the appropriate BC Tech Staffing team. For employment inquiries, use your preferred work location. For employer and client inquiries, use the applicable worksite location.</p>
+        </div>
+
+        <hr style="border:0;border-top:1px solid #dce4e9;margin:30px 0;">
+
+        <h3>Your Message</h3>
+
+        <label for="message">How May We Assist You? <span class="required">*</span></label>
+
+        <textarea id="message" name="message" rows="7" maxlength="2000" placeholder="Please provide details regarding your inquiry." required></textarea>
+
+        <p style="font-size:13px;color:#637687;">Please do not include Social Security numbers, banking information, identification documents or other sensitive personal information.</p>
+
+        <label class="contact-consent">
+            <input type="checkbox" name="contact_consent" value="Agreed" required>
+            <span>I authorize BC Tech Staffing to contact me regarding this inquiry. <span class="required">*</span></span>
+        </label>
+
+        <label class="contact-consent">
+            <input type="checkbox" name="privacy_acknowledgment" value="Agreed" required>
+            <span>I acknowledge the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. <span class="required">*</span></span>
+        </label>
+
+        <div class="contact-note">
+            <strong>Sending Your Inquiry</strong>
+            <p>Your message will be prepared in your email application and addressed to the appropriate department.</p>
+            <p style="margin-bottom:0;">You must send the prepared email to complete your inquiry. You may attach relevant documents before sending, provided they do not contain sensitive information.</p>
+        </div>
+
+        <button type="submit" class="btn" style="width:100%;font-size:17px;padding:16px;">
+            Prepare My Message
+        </button>
+
+        <p class="status" id="contact-status" role="status" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<!-- QUICK LINKS -->
+
+<section class="section">
+
+    <div style="text-align:center;">
+        <span class="eyebrow" style="color:#176c9c;">Helpful Resources</span>
+        <h2>Find What You're Looking For.</h2>
+    </div>
+
+    <div class="grid">
+
+        <article>
+            <h3>Request Employees</h3>
+            <p>Tell us about your organization's staffing requirements and upcoming workforce needs.</p>
+            <a class="btn" href="request.html">Request Talent</a>
+        </article>
+
+        <article>
+            <h3>Direct Hire Recruitment</h3>
+            <p>Explore targeted recruitment and professional search services for permanent positions.</p>
+            <a class="btn" href="direct-hire.html">Direct Hire Services</a>
+        </article>
+
+        <article>
+            <h3>Current Job Openings</h3>
+            <p>Browse available employment opportunities by location, category and employment type.</p>
+            <a class="btn" href="jobs.html">Search Jobs</a>
+        </article>
+
+        <article>
+            <h3>Employment Applications</h3>
+            <p>Submit your qualifications, employment preferences and relevant experience.</p>
+            <a class="btn" href="apply.html">Apply Now</a>
+        </article>
+
+        <article>
+            <h3>Industries We Serve</h3>
+            <p>Discover our workforce solutions across industrial, technical and professional sectors.</p>
+            <a class="btn" href="industries.html">Explore Industries</a>
+        </article>
+
+        <article>
+            <h3>Locations &amp; Coverage</h3>
+            <p>Learn more about our physical offices, regional markets and nationwide service capabilities.</p>
+            <a class="btn" href="locations.html">Explore Locations</a>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="cta">
+
+    <span class="eyebrow">Your Nationwide Workforce Partner</span>
+
+    <h2>Texas Roots. Nationwide Reach.</h2>
+
+    <p>Building meaningful relationships, connecting exceptional talent and supporting businesses across diverse industries.</p>
+
+    <a class="btn btn-white" href="locations.html">Explore Our Coverage</a>
+
+    <a class="btn btn-outline" href="request.html">Partner With Us</a>
+
+    <a class="btn btn-outline" href="careers.html">Explore Careers</a>
+
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<!-- CONTACT FORM LOGIC -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("general-contact-form");
+    const inquiry = document.getElementById("inquiry");
+    const companyField = document.getElementById("company-field");
+    const company = document.getElementById("company-name");
+    const companyRequired = document.getElementById("company-required");
+    const instructions = document.getElementById("location-instructions");
+    const params = new URLSearchParams(window.location.search);
+
+    const requestedInquiry = params.get("inquiry");
+
+    if (requestedInquiry) {
+
+        const match = Array.from(inquiry.options).find(option =>
+            option.value.toLowerCase() === requestedInquiry.toLowerCase()
+        );
+
+        if (match) {
+            inquiry.value = match.value;
+        }
+
+    }
+
+    function updateInquiry() {
+
+        const selected = inquiry.value;
+
+        const businessInquiry = [
+            "Employer Inquiry",
+            "Direct Hire Inquiry",
+            "Existing Client Support",
+            "Billing & Timesheets"
+        ].includes(selected);
+
+        const applicantInquiry = [
+            "Job Seeker Inquiry",
+            "Application Status"
+        ].includes(selected);
+
+        company.required = businessInquiry;
+        companyRequired.hidden = !businessInquiry;
+        companyField.hidden = applicantInquiry;
+        company.disabled = applicantInquiry;
+
+        if (applicantInquiry) {
+
+            instructions.textContent =
+                "Enter your preferred work location or the location of the position you applied for.";
+
+        } else if (businessInquiry) {
+
+            instructions.textContent =
+                "Enter the worksite location associated with your staffing request or existing client inquiry.";
+
+        } else {
+
+            instructions.textContent =
+                "Enter the location associated with your inquiry so we can connect you with the appropriate department.";
+
+        }
+
+        form.dataset.inquiry = selected || "General Inquiry";
+
+    }
+
+    inquiry.addEventListener("change", updateInquiry);
+
+    updateInquiry();
+
+});
+</script>
+
+</body>
+</html>
