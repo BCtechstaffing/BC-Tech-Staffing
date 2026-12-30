@@ -1,0 +1,447 @@
+
+[
+    {
+        "id": "BC-1001",
+        "title": "Procurement & Scheduling Manager",
+        "location": "San Antonio, TX",
+        "zip": "78213",
+        "category": "Professional & Executive",
+        "type": "Direct Hire",
+        "pay": "$60,000 - $85,000 annually",
+        "schedule": "Full-time",
+        "description": "Seeking an experienced Procurement & Scheduling Manager for a food manufacturing operation. This position oversees procurement, supplier relationships, raw material sourcing and production scheduling.",
+        "responsibilities": [
+            "Oversee purchasing and procurement activities.",
+            "Manage supplier relationships and negotiations.",
+            "Coordinate production schedules.",
+            "Monitor inventory and raw material availability.",
+            "Collaborate with operations and executive leadership."
+        ],
+        "qualifications": [
+            "Relevant procurement and supply chain experience.",
+            "Production scheduling experience.",
+            "Strong organizational and negotiation skills.",
+            "Food manufacturing experience preferred."
+        ],
+        "benefits": [
+            "Health insurance",
+            "Vision insurance",
+            "401(k)",
+            "401(k) matching",
+            "Paid time off",
+            "Family leave"
+        ],
+        "openings": 1,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1002",
+        "title": "Bakery Assistant",
+        "location": "San Antonio, TX",
+        "zip": "78207",
+        "category": "Hospitality & Events",
+        "type": "Temporary",
+        "pay": "$13.00/hr",
+        "schedule": "Part-time, on-call as needed",
+        "description": "Seeking dependable individuals to assist with bakery and restaurant operations in the downtown San Antonio area.",
+        "responsibilities": [
+            "Assist with daily bakery and restaurant operations.",
+            "Maintain clean and organized work areas.",
+            "Support staff with assigned duties."
+        ],
+        "qualifications": [
+            "Dependable attendance.",
+            "Availability for on-call assignments.",
+            "Ability to work in a fast-paced environment."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1003",
+        "title": "Graders / Stackers",
+        "location": "Pharr, TX",
+        "zip": "78577",
+        "category": "General Labor & Production",
+        "type": "Contract",
+        "pay": "$9.00/hr",
+        "schedule": "Full-time, 40-60 hours per week",
+        "description": "Seeking dependable individuals for grading, stacking and general production assignments in Pharr, Texas.",
+        "responsibilities": [
+            "Grade and sort products.",
+            "Stack materials and products.",
+            "Assist with daily production operations.",
+            "Follow workplace safety procedures."
+        ],
+        "qualifications": [
+            "Ability to perform repetitive physical tasks.",
+            "Dependable attendance.",
+            "Availability to work extended hours."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1004",
+        "title": "General Labor - TWIC Required",
+        "location": "Brownsville, TX",
+        "zip": "",
+        "category": "General Labor & Production",
+        "type": "To Be Discussed",
+        "pay": "$15.00/hr",
+        "schedule": "Contact recruiter for schedule",
+        "description": "Seeking general labor personnel with a valid Transportation Worker Identification Credential (TWIC) for assignments in Brownsville, Texas.",
+        "responsibilities": [
+            "Perform assigned general labor duties.",
+            "Assist with daily worksite operations.",
+            "Follow site safety requirements."
+        ],
+        "qualifications": [
+            "Valid TWIC card required.",
+            "Ability to perform physical labor.",
+            "Dependable attendance."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1005",
+        "title": "Bussers & Dishwashers",
+        "location": "San Antonio, TX",
+        "zip": "",
+        "category": "Hospitality & Events",
+        "type": "Temporary",
+        "pay": "$13.00/hr",
+        "schedule": "Based on assignment availability",
+        "description": "Seeking reliable bussers and dishwashers to support restaurant operations in a fast-paced hospitality environment.",
+        "responsibilities": [
+            "Clear and clean dining tables.",
+            "Wash dishes and kitchen utensils.",
+            "Maintain clean and sanitary work areas.",
+            "Assist restaurant staff as needed."
+        ],
+        "qualifications": [
+            "Ability to work in a fast-paced environment.",
+            "Dependable attendance.",
+            "Ability to stand for extended periods."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1006",
+        "title": "Heat Treat Technician",
+        "location": "Houston, TX",
+        "zip": "",
+        "category": "Skilled Trades",
+        "type": "To Be Discussed",
+        "pay": "$20.00 - $30.00/hr",
+        "schedule": "Contact recruiter for schedule",
+        "description": "Seeking heat treat technicians to support industrial heat treatment operations in the Houston area.",
+        "responsibilities": [
+            "Assist with industrial heat treatment processes.",
+            "Operate applicable heat treatment equipment.",
+            "Monitor process temperatures and equipment.",
+            "Follow technical specifications and safety procedures."
+        ],
+        "qualifications": [
+            "Relevant heat treatment experience.",
+            "Knowledge of industrial safety practices.",
+            "Ability to follow technical instructions."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1007",
+        "title": "Mushroom Harvester",
+        "location": "Madisonville, TX",
+        "zip": "77864",
+        "category": "Food Processing & Agriculture",
+        "type": "To Be Discussed",
+        "pay": "$11.25/hr training; production-based earnings up to $18/hr",
+        "schedule": "4 days on, 2 days off. Typically 6 AM - 9 PM. Extended shifts required.",
+        "description": "Seeking hardworking individuals for physically demanding mushroom harvesting positions. Employees receive hourly training pay before transitioning to production-based compensation. Earnings depend on individual production.",
+        "responsibilities": [
+            "Harvest mushrooms according to quality standards.",
+            "Maintain productivity throughout extended shifts.",
+            "Follow sanitation and workplace safety procedures.",
+            "Perform repetitive physical tasks."
+        ],
+        "qualifications": [
+            "Ability to lift up to 25 pounds.",
+            "Ability to work extended shifts.",
+            "Must pass required drug screening.",
+            "Facility-approved self-cleaning tread footwear required.",
+            "Must be prepared for physically demanding work.",
+            "Housing is not provided."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1008",
+        "title": "Event Staff",
+        "location": "San Antonio, TX",
+        "zip": "",
+        "category": "Hospitality & Events",
+        "type": "Temporary",
+        "pay": "$11.00 - $13.00/hr",
+        "schedule": "Event-based assignments",
+        "description": "Seeking professional and dependable event staff for hospitality, special events and venue support throughout San Antonio.",
+        "responsibilities": [
+            "Assist with event operations.",
+            "Support event setup and breakdown.",
+            "Provide professional guest assistance.",
+            "Complete assigned event duties."
+        ],
+        "qualifications": [
+            "Professional appearance and communication.",
+            "Dependable attendance.",
+            "Availability based on event schedules."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1009",
+        "title": "Production Worker",
+        "location": "San Antonio, TX",
+        "zip": "",
+        "category": "General Labor & Production",
+        "type": "To Be Discussed",
+        "pay": "$14.00 - $18.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking dependable production workers to support manufacturing and production operations in San Antonio.",
+        "responsibilities": [
+            "Assist with production and assembly operations.",
+            "Inspect products for quality.",
+            "Maintain clean and organized work areas.",
+            "Follow production and safety procedures."
+        ],
+        "qualifications": [
+            "Ability to perform repetitive tasks.",
+            "Ability to stand for extended periods.",
+            "Dependable attendance."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1010",
+        "title": "Production Worker",
+        "location": "Houston, TX",
+        "zip": "",
+        "category": "General Labor & Production",
+        "type": "To Be Discussed",
+        "pay": "$14.00 - $18.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking dependable production workers for manufacturing and production operations throughout Houston.",
+        "responsibilities": [
+            "Assist with daily production operations.",
+            "Support assembly and packaging activities.",
+            "Maintain product quality.",
+            "Follow workplace safety procedures."
+        ],
+        "qualifications": [
+            "Ability to perform repetitive tasks.",
+            "Ability to stand for extended periods.",
+            "Dependable attendance."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1011",
+        "title": "Production Worker",
+        "location": "Katy, TX",
+        "zip": "",
+        "category": "General Labor & Production",
+        "type": "To Be Discussed",
+        "pay": "$14.00 - $18.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking dependable individuals to support manufacturing, assembly and production operations in the Katy area.",
+        "responsibilities": [
+            "Assist with manufacturing and production tasks.",
+            "Support packaging and assembly operations.",
+            "Maintain organized work areas.",
+            "Follow workplace safety requirements."
+        ],
+        "qualifications": [
+            "Ability to perform repetitive tasks.",
+            "Ability to stand for extended periods.",
+            "Dependable attendance."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1012",
+        "title": "Glass Blow Molder",
+        "location": "Houston, TX",
+        "zip": "",
+        "category": "Skilled Trades",
+        "type": "To Be Discussed",
+        "pay": "$18.00 - $24.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking individuals with relevant glass blow molding experience to support manufacturing operations in Houston.",
+        "responsibilities": [
+            "Operate applicable glass molding equipment.",
+            "Monitor manufacturing processes.",
+            "Inspect finished products for quality.",
+            "Follow equipment and workplace safety procedures."
+        ],
+        "qualifications": [
+            "Relevant glass molding or manufacturing experience.",
+            "Ability to follow technical instructions.",
+            "Attention to product quality and safety."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1013",
+        "title": "Glass Blow Molder",
+        "location": "Gainesville, TX",
+        "zip": "",
+        "category": "Skilled Trades",
+        "type": "To Be Discussed",
+        "pay": "$18.00 - $24.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking individuals with relevant glass blow molding experience to support manufacturing operations in Gainesville.",
+        "responsibilities": [
+            "Operate applicable glass molding equipment.",
+            "Monitor manufacturing processes.",
+            "Inspect finished products for quality.",
+            "Follow equipment and workplace safety procedures."
+        ],
+        "qualifications": [
+            "Relevant glass molding or manufacturing experience.",
+            "Ability to follow technical instructions.",
+            "Attention to product quality and safety."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1014",
+        "title": "Forklift Driver",
+        "location": "Houston, TX",
+        "zip": "",
+        "category": "Warehouse & Logistics",
+        "type": "To Be Discussed",
+        "pay": "$18.00 - $20.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking experienced forklift drivers to support warehouse, distribution and material handling operations in Houston.",
+        "responsibilities": [
+            "Safely operate assigned forklift equipment.",
+            "Load, unload and transport materials.",
+            "Assist with warehouse operations.",
+            "Follow equipment inspection and safety procedures."
+        ],
+        "qualifications": [
+            "Relevant forklift operating experience.",
+            "Ability to safely handle materials.",
+            "Ability to meet applicable equipment training requirements."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1015",
+        "title": "Forklift Driver",
+        "location": "San Antonio, TX",
+        "zip": "",
+        "category": "Warehouse & Logistics",
+        "type": "To Be Discussed",
+        "pay": "$18.00 - $20.00/hr",
+        "schedule": "Contact recruiter for available shifts",
+        "description": "Seeking experienced forklift drivers for warehouse, distribution and material handling operations in San Antonio.",
+        "responsibilities": [
+            "Safely operate assigned forklift equipment.",
+            "Load, unload and transport materials.",
+            "Assist with inventory and warehouse operations.",
+            "Follow equipment inspection and safety procedures."
+        ],
+        "qualifications": [
+            "Relevant forklift operating experience.",
+            "Ability to safely handle materials.",
+            "Ability to meet applicable equipment training requirements."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    },
+    {
+        "id": "BC-1016",
+        "title": "Electrician",
+        "location": "San Antonio, TX",
+        "zip": "",
+        "category": "Skilled Trades",
+        "type": "To Be Discussed",
+        "pay": "$23.00 - $45.00/hr depending on experience",
+        "schedule": "Contact recruiter for project schedule",
+        "description": "Seeking electricians for opportunities in San Antonio, Texas. Compensation depends on experience, qualifications and position requirements. No per diem is provided.",
+        "responsibilities": [
+            "Perform assigned electrical installation and maintenance duties.",
+            "Read applicable electrical drawings and specifications.",
+            "Assist with electrical troubleshooting.",
+            "Follow electrical codes and workplace safety requirements."
+        ],
+        "qualifications": [
+            "Relevant electrical experience.",
+            "Applicable electrical licensing as required by the position.",
+            "Knowledge of electrical safety procedures.",
+            "Must be available to work in San Antonio.",
+            "No per diem provided."
+        ],
+        "benefits": [],
+        "openings": null,
+        "posted": "",
+        "closing": "",
+        "active": true
+    }
+]
